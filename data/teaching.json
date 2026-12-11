@@ -1,0 +1,2213 @@
+{
+  "title": "Teaching",
+  "intro": "Courses I teach at NIT Srinagar, by academic year. Each course links to its own page with the syllabus, lecture schedule, readings and videos.",
+  "_how_it_works": "One entry in 'courses' per offering (a course in a given semester). Its page is course.html?id=<id>, so keep ids unique. Lectures are grouped into 'units' (title, optional reading 'reference', 'lectures'). Optional fields: code, days, venue, description, overview, prerequisites, playlist, textbooks, references, announcements, website (an external course site, used instead of the generated page).",
+  "_example_course": {
+    "id": "itt303-autumn-2027",
+    "title": "Computer Organization and Architecture",
+    "code": "ITT303",
+    "session": "Autumn",
+    "year": 2027,
+    "academicYear": "2027-28",
+    "institute": "NIT Srinagar",
+    "instructor": "Dr. Janibul Bashir",
+    "days": "Mon, Tue, Wed",
+    "venue": "PF3",
+    "description": "Short catalogue description.",
+    "overview": "One-paragraph overview shown on the course page.",
+    "textbooks": [{"type":"Text Book (TB 1)","title":"Book title","author":"Author"}],
+    "announcements": [{"text":"Classes start on ...","url":"","label":""}],
+    "units": [
+      {
+        "title": "Unit title",
+        "reference": "TB-Chapter 1",
+        "lectures": [{"no":1,"topic":"Topic","date":"2027-07-20","links":[{"label":"slides","url":""},{"label":"video","url":""}]}]
+      }
+    ]
+  },
+  "courses": [
+    {
+      "id": "itt303-autumn-2026",
+      "title": "Computer Organization and Architecture",
+      "code": "ITT303",
+      "session": "Autumn",
+      "year": 2026,
+      "academicYear": "2026-27",
+      "institute": "NIT Srinagar",
+      "instructor": "Dr. Janibul Bashir",
+      "days": "Mon, Tues, Wed",
+      "venue": "PF3",
+      "description": "Introduction to computer architecture, Language of Bits, Assembly Language, Instruction set Architecture, RISC-V, Basic Processor Design, Pipelining, Computer Arithmetic, and Memory.",
+      "overview": "In this course, we'll study about the architecture and organization of computer systems. We will study about the basic processor designing, pipelining and memory systems.",
+      "playlist": {"label":"Video playlist","url":"https://youtu.be/4lcKj0xnXkg?si=Hj2FSoizkF3dLVOy"},
+      "textbooks": [
+        {"type":"Text Book (TB 1)","title":"Computer Organisation and Architecture","author":"Smruti Ranjan Sarangi"},
+        {"type":"Text Book (TB 2)","title":"Digital Design and Computer Architecture","author":"Harris et al."},
+        {"type":"Reference (R1)","title":"Computer Organisation and Embedded Systems","author":"Carl Hamachar et al."},
+        {"type":"Reference (R2)","title":"Computer Organisation and Design","author":"Patterson et al."}
+      ],
+      "announcements": [
+        {"text":"Classes Started From 20-07-2026","url":"","label":""},
+        {
+          "text": "Tutorial 1 Released",
+          "url": "https://docs.google.com/document/d/199C-MZR_a6_r04tpM5yo1YhK83_pTy3hg7kBD-If1BY/edit?usp=sharing",
+          "label": "link"
+        },
+        {"text":"Assignment 1","url":"https://drive.google.com/drive/folders/1193zzAnD-roKhECHp0AmlkdjcE304Bxz?usp=sharing","label":"link"}
+      ],
+      "units": [
+        {
+          "title": "Introduction to Computer Architecture",
+          "reference": "TB-Chapter 1, 3,R2-Chapter 1,2",
+          "lectures": [
+            {
+              "no": 1,
+              "topic": "Introduction and Basics, Instruction Set Architecture, MicroArchitecture",
+              "date": "2026-07-20",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=9SmFms2mS5g"}]
+            },
+            {
+              "no": 2,
+              "topic": "Introduction to Computers, Von Neumann Model for Computers",
+              "date": "2026-07-22",
+              "links": [{"label":"video","url":"https://youtu.be/v2OqtGqG9hA?si=_ew1AVfef7xEKz3Z"}]
+            },
+            {
+              "no": 3,
+              "topic": "Memory, Byte Addressability, Processing Unit, Registers",
+              "date": "2026-07-23",
+              "links": [{"label":"video","url":"https://youtu.be/v2OqtGqG9hA?si=_ew1AVfef7xEKz3Z"}]
+            },
+            {
+              "no": 4,
+              "topic": "Control Unit, Program Counter, Sequential Execution, Control flow and Data Flow Model",
+              "date": "2026-07-24",
+              "links": [{"label":"video","url":"https://youtu.be/v2OqtGqG9hA?si=_ew1AVfef7xEKz3Z"}]
+            },
+            {
+              "no": 5,
+              "topic": "Instructions, Types of Instructions, Register Transfer Notation, Assembly Language, Assemblers",
+              "date": "2026-07-27",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=yNF_-pM-Rak&list=PLIan5dMC_5kE"}]
+            },
+            {
+              "no": 6,
+              "topic": "Addressing Modes",
+              "date": "2026-07-28",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=yNF_-pM-Rak&list=PLIan5dMC_5kE"}]
+            }
+          ]
+        },
+        {
+          "title": "Language of Bits and Computer Arithmetic (TB-Chapter 2, 3, R-Chapter 1, 9)",
+          "selfReading": true,
+          "reference": "",
+          "lectures": [
+            {
+              "no": 1,
+              "topic": "Compilation Flow: Compiler, Assembler, Linker and Loader",
+              "date": "",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=_hqcui4GTf0&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=15"}]
+            },
+            {
+              "no": 2,
+              "topic": "Language of Bits | Number system | Decimal to Binary Conversion",
+              "date": "",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=ZBUthgi4G2w&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=6"}]
+            },
+            {
+              "no": 3,
+              "topic": "Representing signed numbers | Sign Magnitude | 1's Complement | 2's complement method",
+              "date": "",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=urWNNSVMUOI&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=6"}]
+            },
+            {
+              "no": 4,
+              "topic": "Floating Point number representation | IEEE754 Format | Normal &amp; Denormal Numbers",
+              "date": "",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=Dh0WPwVZF3c&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=7"}]
+            },
+            {
+              "no": 5,
+              "topic": "Computer Arithmetic: Binary Addition and Subtraction, Ripple carry adder, Carry Lookahead adder",
+              "date": "",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=7pAt45YTHwo&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=8"}]
+            },
+            {
+              "no": 6,
+              "topic": "Computer Arithmetic: Multiplication of Binary Numbers, Iterative Algorithm, Booths Algorithm",
+              "date": "",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=2i3jD5g9l6I&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=10"}]
+            }
+          ]
+        },
+        {
+          "title": "Digital Logic: Gates, Registers,and Memories",
+          "reference": "Reference: TB1 Chapter 6, TB2 Chapter 1,2,3,5",
+          "lectures": [
+            {
+              "no": 7,
+              "topic": "Digital Logic: Switching Networks, NMOS and PMOS Transistors",
+              "date": "2026-08-03",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=ddhWzGFj_ww"}]
+            },
+            {
+              "no": 8,
+              "topic": "Combinational Circuits such as Multiplexer, Decoder, Logic using multiplexers",
+              "date": "2026-08-04",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=ddhWzGFj_ww"}]
+            },
+            {
+              "no": 9,
+              "topic": "Tristate Buffer, Decoder, Encoder, Logic using Encoders, LUTs, PLA",
+              "date": "2026-08-07",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=ddhWzGFj_ww"}]
+            },
+            {
+              "no": 10,
+              "topic": "Introduction to Sequential Logic, SRAM Memory Cell, Latches",
+              "date": "2026-08-10",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=vMzblYbeXIg"}]
+            },
+            {
+              "no": 11,
+              "topic": "Designing of larger Memories, 2.5D memory architecture, DRAM Memory",
+              "date": "2026-08-11",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=vMzblYbeXIg"}]
+            },
+            {
+              "no": 12,
+              "topic": "Clocks, Flip Flops, Registers between CL",
+              "date": "2026-08-12",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=vMzblYbeXIg"}]
+            }
+          ]
+        },
+        {
+          "title": "RISC-V Instruction Set Architecture",
+          "reference": "Reference: RISC-V online documentation",
+          "lectures": [
+            {
+              "no": 13,
+              "topic": "Introduction to RISC V ISA and Base Integer Version",
+              "date": "2026-08-17",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=JZqfFwgQ5q4"}]
+            },
+            {
+              "no": 14,
+              "topic": "RV32I Instructions: R/I Format instructions",
+              "date": "2026-08-18",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=JZqfFwgQ5q4"}]
+            },
+            {
+              "no": 15,
+              "topic": "RV32I instructions: Load and S Format instructions",
+              "date": "2026-08-19",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=JZqfFwgQ5q4"}]
+            },
+            {
+              "no": 16,
+              "topic": "RV32I instructions: SB/UJ format instructions",
+              "date": "2026-08-24",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=JZqfFwgQ5q4"}]
+            }
+          ]
+        },
+        {
+          "title": "Processor Designing",
+          "reference": "TB-Chapter 8, R-Chapter 5",
+          "lectures": [
+            {
+              "no": 17,
+              "topic": "Processor Design: Von Neumann Model, RISC V DataPath",
+              "date": "2026-08-25",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=cJjVBYS0MzA&list=PLIan5dMC_5kE&index=1"}]
+            },
+            {
+              "no": 18,
+              "topic": "Processor Design: Fetch and Decode Stage",
+              "date": "2026-08-26",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=cJjVBYS0MzA&list=PLIan5dMC_5kE&index=1"}]
+            },
+            {
+              "no": 19,
+              "topic": "Processor Design: Execute, Memory Access, and Register Write-back Stag",
+              "date": "2026-09-01",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=cJjVBYS0MzA&list=PLIan5dMC_5kE&index=1"}]
+            },
+            {
+              "no": 20,
+              "topic": "Single Cycle and Multi Cycle Processors",
+              "date": "2026-09-14",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=ZcmimDJupsM&list=PLIan5dMC_5kE&index=9"}]
+            },
+            {
+              "no": 21,
+              "topic": "Design of a Control Unit | Hardwired Control | Microprogrammed Control",
+              "date": "2026-09-16",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=ZcmimDJupsM&list=PLIan5dMC_5kE&index=9"}]
+            },
+            {"no":"-","topic":"QUIZ 1","date":"2026-09-03","links":[]},
+            {
+              "no": 22,
+              "topic": "Processor Performance | Thermal Breakdown",
+              "date": "2026-09-15",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=cJjVBYS0MzA&list=PLIan5dMC_5kE&index=1"}]
+            }
+          ]
+        },
+        {
+          "title": "Processor Pipelining",
+          "reference": "TB-Chapter 9, R-Chapter 6",
+          "lectures": [
+            {
+              "no": 23,
+              "topic": "Processor Pipelining: Uniform Pipeline, Ideal Pipeline, Pipeline Diagram, 5-stage pipeline",
+              "date": "2026-09-21",
+              "links": []
+            },
+            {"no":24,"topic":"Pipeline Hazards: Data Hazard, Control Hazard, and Structural Hazard","date":"2026-09-22","links":[]},
+            {"no":25,"topic":"Handling RAW Hazards: Software Solution, Dependency-Check Logic, and Scoreboarding","date":"2026-09-23","links":[]},
+            {"no":27,"topic":"Handling exceptions | Precise Exceptions | Tutorials","date":"2026-09-30","links":[]},
+            {"no":26,"topic":"Handling Control Hazards - Stalling Pipeline, Delayed Branching, Branch Prediction","date":"2026-09-29","links":[]}
+          ]
+        },
+        {
+          "title": "Memory System",
+          "reference": "TB-Chapter 10",
+          "lectures": [
+            {
+              "no": 28,
+              "topic": "Introduction to Memories and Memory Interleaving: Channels, Ranks, Banks and Memory Arrays",
+              "date": "2026-10-01",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=7J7X7aZvMXQ"}]
+            },
+            {
+              "no": 29,
+              "topic": "Memory System: On-chip and Off-chip Memory, Principle of Locality, Need of Caches",
+              "date": "2026-10-05",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=bWTwp_AoTjU&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=29"}]
+            },
+            {
+              "no": 30,
+              "topic": "Cache Mapping Techniques: Fully Associative, Direct Mapping, and Set Associative",
+              "date": "2026-10-06",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=La2N4XEhai8&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=30"}]
+            },
+            {
+              "no": 31,
+              "topic": "Cache Operations, Write-back, and Write-Through Cache, Cache Misses, Cache Optimizations",
+              "date": "2026-10-07",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=0tB3kaAE4iY&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=31"}]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "itl352-spring-2026",
+      "title": "Machine Learning Lab",
+      "code": "ITL352",
+      "session": "Spring",
+      "year": 2026,
+      "academicYear": "2025-26",
+      "institute": "NIT Srinagar",
+      "instructor": "Dr. Janibul Bashir",
+      "description": "Implementation of Regression and classification models, SVMs, Neural networks for series and image data, dimensionality reduction, clustering implementation"
+    },
+    {
+      "id": "itt352-spring-2026",
+      "title": "Machine Learning",
+      "code": "ITT352",
+      "session": "Spring",
+      "year": 2026,
+      "academicYear": "2025-26",
+      "institute": "NIT Srinagar",
+      "instructor": "Dr. Janibul Bashir",
+      "description": "Introduction to ML, Regression and Classification, Linear Classifiers, Probabilistic Modelling, non-parametric models, Basics of neural networks, backpropagation, unsupervised learning algorithms and basics of reinforcement learning",
+      "references": [
+        {
+          "text": "Stanford CS229: Machine Learning by Prof. Andrew NG",
+          "url": "https://www.youtube.com/playlist?list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU",
+          "label": "videos"
+        },
+        {
+          "text": "Machine Learning by Dr. Janibul Bashir",
+          "url": "https://www.youtube.com/playlist?list=PLUbapHgKkROn1Cke9bNhurmqYgNa3OyEA",
+          "label": "videos"
+        },
+        {"text":"MIT's 6.036 course: Introduction to Machine Learning.","url":"https://tamarabroderick.com/ml.html","label":"course website"}
+      ],
+      "units": [
+        {
+          "title": "Support Vector Machines and Kernel Methods",
+          "reference": "",
+          "lectures": [
+            {
+              "no": 18,
+              "topic": "Support Vector Machines | Introduction | Functional Margin",
+              "date": "2026-03-12",
+              "links": [
+                {"label":"video lecture","url":"https://youtu.be/Ms9FVbxENXM?si=R1MBNIz7JSWzfxhc"},
+                {"label":"tutorial","url":"https://scikit-learn.org/stable/modules/metrics.html"}
+              ]
+            },
+            {
+              "no": 19,
+              "topic": "Support Vector Machines | Geometric Margin | Loss | Limitations of Hard Margin",
+              "date": "2026-03-12",
+              "links": [{"label":"video lecture","url":"https://youtu.be/2-eh0yJHo4g?si=X5rDB9zNsCRHvHEl"}]
+            },
+            {
+              "no": 20,
+              "topic": "Limitations of Hard SVM | Soft Support Vector Machines | Slack Variables | Hinge Loss",
+              "date": "2026-03-16",
+              "links": [{"label":"video lecture","url":"https://youtu.be/ZOhr5u_qhRc?si=eYYX0mNvWTE1Q_d9"}]
+            },
+            {
+              "no": 21,
+              "topic": "Kernels Methods | Features Maps",
+              "date": "2026-03-17",
+              "links": [
+                {"label":"video lecture","url":"https://youtu.be/LRVRqUpTUAo?si=UHW7ah1_M5D0jmrJ"},
+                {
+                  "label": "python example",
+                  "url": "https://scikit-learn.org/stable/auto_examples/svm/plot_custom_kernel.html#sphx-glr-auto-examples-svm-plot-custom-kernel-py"
+                },
+                {"label":"master notes for cs229","url":"https://cs229.stanford.edu/lectures-spring2022/main_notes.pdf"},
+                {"label":"section 5.1 - 5.4","url":"#"}
+              ]
+            },
+            {
+              "no": 22,
+              "topic": "Kernels Methods | Kernel Trick | Gram Matrix | Kernel Functions",
+              "date": "2026-03-18",
+              "links": [{"label":"video lecture","url":"https://youtu.be/why7Coe8B0o?si=LSbhcf1yuk-5XaFK"}]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "itt303-autumn-2025",
+      "title": "Computer Organization and Architecture",
+      "code": "ITT303",
+      "session": "Autumn",
+      "year": 2025,
+      "academicYear": "2025-26",
+      "institute": "NIT Srinagar",
+      "instructor": "Dr. Janibul Bashir",
+      "days": "Mon, Thur, Fri",
+      "description": "Introduction to computer architecture, Language of Bits, Assembly Language, Instruction set Architecture, RISC-V, Basic Processor Design, Pipelining, Computer Arithmetic, and Memory.",
+      "overview": "In this course, we'll study about the architecture and organization of computer systems. We will study about the basic processor designing, pipelining and memory systems.",
+      "playlist": {"label":"Video playlist","url":"https://youtu.be/4lcKj0xnXkg?si=Hj2FSoizkF3dLVOy"},
+      "textbooks": [
+        {"type":"Text Book (TB 1)","title":"Computer Organisation and Architecture","author":"Smruti Ranjan Sarangi"},
+        {"type":"Text Book (TB 2)","title":"Digital Design and Computer Architecture","author":"Harris et al."},
+        {"type":"Reference (R1)","title":"Computer Organisation and Embedded Systems","author":"Carl Hamachar et al."},
+        {"type":"Reference (R2)","title":"Computer Organisation and Design","author":"Patterson et al."}
+      ],
+      "announcements": [{"text":"Classes commenced 06-08-2023.","url":"","label":""}],
+      "units": [
+        {
+          "title": "Introduction to Computer Architecture",
+          "reference": "TB-Chapter 1, 3,R2-Chapter 1,2",
+          "lectures": [
+            {
+              "no": 1,
+              "topic": "Course Introduction and Course Structure",
+              "date": "2025-08-06",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=4lcKj0xnXkg&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=1"}]
+            },
+            {
+              "no": 2,
+              "topic": "Levels of Transformation, Cross Compilation",
+              "date": "2025-08-06",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=4lcKj0xnXkg&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=1"}]
+            },
+            {"no":3,"topic":"Current research and future directions in computer architecture.","date":"2025-08-07","links":[]},
+            {
+              "no": 4,
+              "topic": "What is Architecture and Organization? Computing models: Von Neumann model, Register Based, Registers, Computer architectures",
+              "date": "2025-08-07",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=aFtcgYM1f8Q&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=2"}]
+            },
+            {
+              "no": 5,
+              "topic": "Instruction set Architecture and its components, Microarchitecture and its components",
+              "date": "2025-08-08",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=Pg6G9ZDSnB8&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=3"}]
+            },
+            {
+              "no": 6,
+              "topic": "Addressing modes: Register/Memory direct and indirect modes, AutoIncrement, Autodecrement, Immediate, PC relative, and base-index offset",
+              "date": "2025-08-12",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=9r08qpvx76k&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=4"}]
+            }
+          ]
+        },
+        {
+          "title": "Digital Logic: Gates, Registers,and Memories",
+          "reference": "Reference: TB1 Chapter 6, TB2 Chapter 1,2,3,5",
+          "lectures": [
+            {
+              "no": 7,
+              "topic": "Digital Logic: Switching Networks, NMOS and PMOS Transistors",
+              "date": "2025-08-13",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=chG-isHOE-o&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=17"}]
+            },
+            {
+              "no": 8,
+              "topic": "Combinational Circuits such as Multiplexer, Decoder, Logic using multiplexers",
+              "date": "2025-08-14",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=chG-isHOE-o&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=17"}]
+            },
+            {"no":9,"topic":"Combinational Circuits: Programmable Logic Array, Tri-State Buffer","date":"2025-08-18","links":[]},
+            {
+              "no": 10,
+              "topic": "Sequential Circuits (SC): Need of SC, SRAM Memory",
+              "date": "2025-08-19",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=IcmtZzhces0&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=17"}]
+            },
+            {
+              "no": 11,
+              "topic": "2.5D memory architecture, DRAM memory",
+              "date": "2025-08-20",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=IcmtZzhces0&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=17"}]
+            },
+            {"no":12,"topic":"Latches, Clock, Flip Flops","date":"2025-08-25","links":[]}
+          ]
+        },
+        {
+          "title": "RISC-V ISA and Compilation Flow",
+          "reference": "Reference: RISC-V online documentation",
+          "lectures": [
+            {
+              "no": 13,
+              "topic": "Introduction to RISC V ISA and Base Integer Version",
+              "date": "2025-08-28",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=pczusEJ8cqM&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=11"}]
+            },
+            {
+              "no": 14,
+              "topic": "RV32I Instructions: R/I Format instructions",
+              "date": "2025-08-29",
+              "links": [
+                {"label":"video lecture1","url":"https://www.youtube.com/watch?v=pczusEJ8cqM&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=11"},
+                {"label":"video lecture2","url":"https://www.youtube.com/watch?v=9VpFdAQ3ToM&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=12"}
+              ]
+            },
+            {
+              "no": 15,
+              "topic": "RV32I instructions: Load and S Format instructions",
+              "date": "2025-09-01",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=et_QueQxaX4&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=13"}]
+            },
+            {
+              "no": 16,
+              "topic": "RV32I instructions: SB/UJ format instructions, RISCV assembly programs",
+              "date": "2025-09-01",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=ZS_WwzYQDmM&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=14"}]
+            }
+          ]
+        },
+        {
+          "title": "Processor Designing",
+          "reference": "TB-Chapter 8, R-Chapter 5",
+          "lectures": [
+            {
+              "no": 17,
+              "topic": "Processor Design: Von Neumann Model, RISC V DataPath, Control Path, Fetch Stage, and Decode Stage",
+              "date": "2025-09-08",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=oWUNB3u73Cs&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=19"}]
+            },
+            {
+              "no": 18,
+              "topic": "Processor Design: Execute, Memory Access, and Register Write-back Stage",
+              "date": "2025-09-09",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=elwe-ZMQaVg&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=20"}]
+            },
+            {"no":19,"topic":"Processor Design: Design of Control Path, Hardwired Control Unit","date":"2025-09-11","links":[]},
+            {
+              "no": 20,
+              "topic": "Microprogrammed Control, Horizontal and Vertical Microprogramming",
+              "date": "2025-09-12",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=qbZQ-YqPi_c&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=21"}]
+            },
+            {
+              "no": 21,
+              "topic": "Single-Cycle and Multi-Cycle Processors, Thermal Breakdown, Performance Equation",
+              "date": "2025-09-16",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=EayIuLNBukQ&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=22"}]
+            }
+          ]
+        },
+        {
+          "title": "Processor Pipelining",
+          "reference": "TB-Chapter 9, R-Chapter 6",
+          "lectures": [
+            {
+              "no": 22,
+              "topic": "Processor Pipelining: Uniform Pipeline, Ideal Pipeline, Pipeline Diagram, 5-stage pipeline",
+              "date": "2025-09-17",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=zpxmj1L9Ank&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=24"}]
+            },
+            {
+              "no": 23,
+              "topic": "Pipeline Hazards: Data Hazard",
+              "date": "2025-09-18",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=jh90SK2VEbM&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=25"}]
+            },
+            {
+              "no": 24,
+              "topic": "Pipeline Hazards: Control Hazard, and Structural Hazard",
+              "date": "2025-10-22",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=jh90SK2VEbM&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=25"}]
+            },
+            {
+              "no": 25,
+              "topic": "Handling RAW Hazards: Software Solution, Dependency-Check Logic, and Scoreboarding",
+              "date": "2025-10-23",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=HtuyoRRWNxo&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=26"}]
+            },
+            {
+              "no": 26,
+              "topic": "Handling Control Hazards - Stalling Pipeline, Delayed Branching, Branch Prediction",
+              "date": "2025-10-24",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=79_7s0NJ0RA&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=27"}]
+            }
+          ]
+        },
+        {
+          "title": "Processor Pipelining",
+          "reference": "TB-Chapter 9,R-Chapter 6",
+          "lectures": [
+            {
+              "no": 27,
+              "topic": "Introduction to Memories and Memory Interleaving: Channels, Ranks, Banks and Memory Arrays",
+              "date": "2025-10-27",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=7J7X7aZvMXQ"}]
+            },
+            {"no":"QUIZ 1","topic":"","date":"2025-10-29","links":[]},
+            {"no":"","topic":"MID TERM EXAMINATION","date":"","links":[]},
+            {
+              "no": 28,
+              "topic": "Memory System: On-chip and Off-chip Memory, Principle of Locality, Need of Caches",
+              "date": "2025-10-13",
+              "links": [
+                {"label":"video lecture","url":"https://www.youtube.com/watch?v=bWTwp_AoTjU&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=29"},
+                {"label":"video lecture","url":"https://www.youtube.com/watch?v=bWTwp_AoTjU&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=29"}
+              ]
+            },
+            {
+              "no": "29, 30",
+              "topic": "Cache Mapping Techniques: Fully Associative, Direct Mapping, and Set Associative",
+              "date": "2025-10-14",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=La2N4XEhai8&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=30"}]
+            },
+            {
+              "no": 31,
+              "topic": "Cache Operations, Write-back, and Write-Through Cache, Cache Misses, Cache Optimizations",
+              "date": "2025-10-15",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=0tB3kaAE4iY&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=31"}]
+            }
+          ]
+        },
+        {
+          "title": "Language of Bits and Computer Arithmetic (TB-Chapter 2, 3, R-Chapter 1, 9)",
+          "selfReading": true,
+          "reference": "",
+          "lectures": [
+            {
+              "no": 1,
+              "topic": "Representation of Numbers in Decimal, Octal, Hexadecimal and Binary, signed binary number representation, Floating Point Numbers",
+              "date": "",
+              "links": [
+                {"label":"video lecture1","url":"https://www.youtube.com/watch?v=ZBUthgi4G2w&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=5"},
+                {"label":"video lecture2","url":"https://www.youtube.com/watch?v=urWNNSVMUOI&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=6"},
+                {"label":"video lecture3","url":"https://www.youtube.com/watch?v=Dh0WPwVZF3c&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=7"}
+              ]
+            },
+            {
+              "no": 2,
+              "topic": "Computer Arithmetic: Binary Addition and Subtraction, Ripple carry adder, Carry Lookahead adder",
+              "date": "",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=7pAt45YTHwo&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=8"}]
+            },
+            {
+              "no": 3,
+              "topic": "Computer Arithmetic: Multiplication of Binary Numbers, Iterative Algorithm, Booths Algorithm",
+              "date": "",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=2i3jD5g9l6I&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=10"}]
+            },
+            {
+              "no": 4,
+              "topic": "Computer Arithmetic: Binary Division, Restoring Division Algorithm, Non-Restoring Division Algorithm",
+              "date": "",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=2i3jD5g9l6I&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=10"}]
+            },
+            {
+              "no": 5,
+              "topic": "Arithmetic operations for floating-point numbers, Truncation: Chopping, Von Neumann Rounding, and rounding",
+              "date": "",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=2i3jD5g9l6I&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=10"}]
+            },
+            {
+              "no": 6,
+              "topic": "Compilation Flow: Compiler, Assembler, Linker and Loader",
+              "date": "",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=_hqcui4GTf0&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=15"}]
+            },
+            {
+              "no": 7,
+              "topic": "Virtual Memory: Overlap Problem, Size Problem, Virtual Memory Map, Virtual Address, Physical Address, Segmentation",
+              "date": "",
+              "links": [
+                {"label":"virtual mem","url":"https://www.youtube.com/watch?v=gZLLNPBGznQ&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=32"},
+                {"label":"segmentation","url":"https://www.youtube.com/watch?v=qfiZMD3UWsQ&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=33"}
+              ]
+            },
+            {
+              "no": 8,
+              "topic": "Paging, Page-Tables - Single level, multi-level and Inverted, Translation LookAside Buffer",
+              "date": "",
+              "links": [{"label":"paging","url":"https://www.youtube.com/watch?v=T6x9Xu41XBE&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=34"}]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "itt251-spring-2025",
+      "title": "Operating Systems",
+      "code": "ITT251",
+      "session": "Spring",
+      "year": 2025,
+      "academicYear": "2024-25",
+      "institute": "NIT Srinagar",
+      "instructor": "Dr. Janibul Bashir",
+      "days": "L1 (Mon, Thur, Fri)",
+      "description": "Introduction, System calls and their implementation, Processes, Process Scheduling, Segmentation, Virtual memory, Threads, Concurrency, File System.",
+      "overview": "In this course, we will understand the conceptual pieces that are fundamental to operating systems: virtualization, concurrency, and persistence. In understanding the details, you will also learn the practical, including how an operating system does things like schedule the CPU, manage memory, and store files persistently.",
+      "prerequisites": "Knowledge of C programming (refer to the <i>Head First C</i> book).",
+      "playlist": {"label":"Operating Systems video lectures by Prof. Sorav Bansal","url":"https://homecse.iitd.ac.in/"},
+      "textbooks": [{"type":"Text Book (TB)","title":"Operating System Concepts","author":"A. Silberschatz, P. B. Galvin and G. Gagne (Sixth Edition)"}]
+    },
+    {
+      "id": "itl251-spring-2025",
+      "title": "Operating Systems Lab",
+      "code": "ITL251",
+      "session": "Spring",
+      "year": 2025,
+      "academicYear": "2024-25",
+      "institute": "NIT Srinagar",
+      "instructor": "Dr. Janibul Bashir",
+      "description": "Learning to use linux OS and compiling the same, System call usage, Learning xv6 operating system, shell implementation"
+    },
+    {
+      "id": "itt303-autumn-2024",
+      "title": "Computer Organization and Architecture",
+      "code": "ITT303",
+      "session": "Autumn",
+      "year": 2024,
+      "academicYear": "2024-25",
+      "institute": "NIT Srinagar",
+      "instructor": "Dr. Janibul Bashir",
+      "days": "Mon, Wed, Thur, Fri",
+      "description": "Introduction to computer architecture, Language of Bits, Assembly Language, Instruction set Architecture, RISC-V, Basic Processor Design, Pipelining, Computer Arithmetic, and Memory.",
+      "overview": "In this course, we'll study about the architecture and organization of computer systems. We will study about the basic processor designing, pipelining and memory systems.",
+      "playlist": {"label":"Video playlist","url":"https://www.youtube.com/watch?v=4lcKj0xnXkg&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT"},
+      "textbooks": [
+        {"type":"Text Book (TB 1)","title":"Computer Organisation and Architecture","author":"Smruti Ranjan Sarangi"},
+        {"type":"Text Book (TB 2)","title":"Digital Design and Computer Architecture","author":"Harris et al."},
+        {"type":"Reference (R1)","title":"Computer Organisation and Embedded Systems","author":"Carl Hamachar et al."},
+        {"type":"Reference (R2)","title":"Computer Organisation and Design","author":"Patterson et al."}
+      ],
+      "announcements": [
+        {"text":"The classes have started from 23-08-2024.","url":"","label":""},
+        {
+          "text": "Due date 10 September.",
+          "url": "https://docs.google.com/document/d/1KxHJygDHdid6oCFD6VtRNccnPb0MgMtBUfYDBJ-K7xw/edit?usp=sharing",
+          "label": "Assignment 1"
+        },
+        {"text":"Quiz 1 scheduled 24-10-2024 via Gradescope.","url":"","label":""}
+      ],
+      "units": [
+        {
+          "title": "Introduction to Computer Architecture",
+          "reference": "TB-Chapter 1, 3, R2-Chapter 1,2",
+          "lectures": [
+            {
+              "no": 1,
+              "topic": "Course Introduction and Course Structure",
+              "date": "2024-08-23",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=4lcKj0xnXkg&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=1"}]
+            },
+            {
+              "no": 2,
+              "topic": "Levels of Transformation, Cross Compilation",
+              "date": "2024-08-27",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=4lcKj0xnXkg&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=1"}]
+            },
+            {"no":3,"topic":"Current research and future directions in computer architecture","date":"2024-08-27","links":[]},
+            {
+              "no": 4,
+              "topic": "What is Architecture and Organization? Computing models: Von Neumann model, Register Based, Registers, Computer architectures",
+              "date": "2024-08-28",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=aFtcgYM1f8Q&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=2"}]
+            },
+            {
+              "no": 5,
+              "topic": "Instruction set Architecture and its components, Microarchitecture and its components",
+              "date": "2024-08-29",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=Pg6G9ZDSnB8&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=3"}]
+            },
+            {
+              "no": 6,
+              "topic": "Addressing modes: Register/Memory direct and indirect modes, AutoIncrement, Autodecrement, Immediate, PC relative, and base-index offset",
+              "date": "2024-08-30",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=9r08qpvx76k&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=4"}]
+            }
+          ]
+        },
+        {
+          "title": "Digital logic: Gates, Registers, and Memories",
+          "reference": "Reference: TB1 Chapter 6, TB2 Chapter 1,2,3,5",
+          "lectures": [
+            {
+              "no": 7,
+              "topic": "Digital Logic: Switching Networks, NMOS and PMOS Transistors",
+              "date": "2024-09-02",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=chG-isHOE-o&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=17"}]
+            },
+            {
+              "no": 8,
+              "topic": "Digital Logic: General nMoS logic and PSeudo nMOS Logic",
+              "date": "2024-09-03",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=chG-isHOE-o&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=17"}]
+            },
+            {"no":9,"topic":"Digital Logic: Tristate buffer, Power consumption","date":"2024-09-04","links":[]},
+            {
+              "no": 10,
+              "topic": "Combinational Circuits such as Multiplexer, Decoder, Logic using multiplexers",
+              "date": "2024-09-09",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=chG-isHOE-o&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=17"}]
+            },
+            {"no":11,"topic":"Combinational Circuits: Programmable Logic Array, Introduction to Sequential Circuits","date":"2024-09-10","links":[]},
+            {
+              "no": 12,
+              "topic": "Sequential Circuits (SC): Need of SC, Memory Elements, Flip Flops",
+              "date": "2024-09-11",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=IcmtZzhces0&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=17"}]
+            },
+            {
+              "no": 13,
+              "topic": "Sequential Circuits (SC): Timing of Sequential Circuits, Introduction to memory arrays",
+              "date": "2024-09-12",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=IcmtZzhces0&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=17"}]
+            },
+            {
+              "no": 14,
+              "topic": "Design of SRAMs, DRAMs, ROM and PROM",
+              "date": "2024-09-16",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=IcmtZzhces0&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=17"}]
+            }
+          ]
+        },
+        {
+          "title": "RISC-V ISA and compilation flow",
+          "reference": "Reference: RISC-V online documentation",
+          "lectures": [
+            {
+              "no": 15,
+              "topic": "Introduction to RISC V ISA and Base Integer Version",
+              "date": "2024-09-17",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=pczusEJ8cqM&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=11"}]
+            },
+            {
+              "no": 16,
+              "topic": "RV32I Instructions: R/I Format instructions",
+              "date": "2024-09-18",
+              "links": [
+                {"label":"video lecture1","url":"https://www.youtube.com/watch?v=pczusEJ8cqM&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=11"},
+                {"label":"video lecture2","url":"https://www.youtube.com/watch?v=9VpFdAQ3ToM&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=12"}
+              ]
+            },
+            {
+              "no": 17,
+              "topic": "RV32I instructions: Load and S Format instructions",
+              "date": "2024-09-23",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=et_QueQxaX4&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=13"}]
+            },
+            {
+              "no": 18,
+              "topic": "RV32I instructions: SB/UJ format instructions, RISCV assembly programs",
+              "date": "2024-09-30",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=ZS_WwzYQDmM&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=14"}]
+            }
+          ]
+        },
+        {
+          "title": "Processor Designing",
+          "reference": "TB-Chapter 8, R-Chapter 5",
+          "lectures": [
+            {"no":19,"topic":"Von Neumann Model of Computation for a Processor Design","date":"2024-10-07","links":[]},
+            {
+              "no": 20,
+              "topic": "Processor Design: RISC V DataPath, Control Path, Fetch Stage, and Decode Stage",
+              "date": "2024-10-09",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=oWUNB3u73Cs&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=19"}]
+            },
+            {
+              "no": 21,
+              "topic": "Processor Design: Execute, Memory Access, and Register Write-back Stage",
+              "date": "2024-10-21",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=elwe-ZMQaVg&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=20"}]
+            },
+            {
+              "no": 22,
+              "topic": "Processor Design: Design of Control Path, Hardwired and Microprogrammed Control, Horizontal and Vertical Microprogramming",
+              "date": "2024-10-23",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=qbZQ-YqPi_c&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=21"}]
+            },
+            {
+              "no": 23,
+              "topic": "Single-Cycle and Multi-Cycle Processors, Thermal Breakdown, Performance Equation",
+              "date": "2024-10-23",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=EayIuLNBukQ&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=22"}]
+            },
+            {"no":"QUIZ 1","topic":"","date":"2024-10-24","links":[]}
+          ]
+        },
+        {
+          "title": "Processor Pipelining",
+          "reference": "TB-Chapter 9, R-Chapter 6",
+          "lectures": [
+            {
+              "no": 24,
+              "topic": "Processor Pipelining: Uniform Pipeline, Ideal Pipeline, Pipeline Diagram, 5-stage pipeline",
+              "date": "2024-10-25",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=zpxmj1L9Ank&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=24"}]
+            },
+            {
+              "no": 25,
+              "topic": "Pipeline Hazards: Data Hazard, Control Hazard, and Structural Hazard",
+              "date": "2024-10-25",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=jh90SK2VEbM&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=25"}]
+            },
+            {
+              "no": 26,
+              "topic": "Handling RAW Hazards: Software Solution, Dependency-Check Logic, and Scoreboarding",
+              "date": "2024-10-28",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=HtuyoRRWNxo&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=26"}]
+            },
+            {
+              "no": 27,
+              "topic": "Handling Control Hazards - Stalling Pipeline, Delayed Branching, Branch Prediction",
+              "date": "2024-10-28",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=79_7s0NJ0RA&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=27"}]
+            },
+            {
+              "no": 28,
+              "topic": "Pipeline Hazards Summary, Precise interrupts, Performance Evaluation",
+              "date": "2024-10-29",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=aMEzbfekSLY&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=28"}]
+            }
+          ]
+        },
+        {
+          "title": "Memory System",
+          "reference": "TB-Chapter 10",
+          "lectures": [
+            {
+              "no": 29,
+              "topic": "Introduction to Memories and Memory Interleaving: Channels, Ranks, Banks and Memory Arrays",
+              "date": "2024-11-06",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=7J7X7aZvMXQ"}]
+            },
+            {
+              "no": 30,
+              "topic": "Memory System: On-chip and Off-chip Memory, Principle of Locality, Need of Caches",
+              "date": "2024-11-06",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=bWTwp_AoTjU&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=29"}]
+            },
+            {
+              "no": 31,
+              "topic": "Cache Mapping Techniques: Fully Associative, Direct Mapping, and Set Associative",
+              "date": "2024-11-07",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=La2N4XEhai8&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=30"}]
+            },
+            {
+              "no": 32,
+              "topic": "Cache Operations, Write-back, and Write-Through Cache, Cache Misses, Cache Optimizations",
+              "date": "2024-11-08",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=0tB3kaAE4iY&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=31"}]
+            },
+            {
+              "no": 33,
+              "topic": "Introduction to Multiprocessors, Asymmetric and Symmetric Multiprocessing, Loosely Coupled and Tightly coupled multiprocessors, Multicores",
+              "date": "2024-11-11",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=qiNCw_liTPA&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=35"}]
+            },
+            {
+              "no": 34,
+              "topic": "Flynn's classification: SISD, SIMD, MISD, MIMD, Multithreading: coarse-grained, fine-grained, and simultaneous multithreading",
+              "date": "2024-11-12",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=A9XPm1JuE-M&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=36"}]
+            }
+          ]
+        },
+        {
+          "title": "Language of Bits and Computer Arithmetic (TB-Chapter 2, 3, R-Chapter 1, 9)",
+          "selfReading": true,
+          "reference": "",
+          "lectures": [
+            {
+              "no": 1,
+              "topic": "Representation of Numbers in Decimal, Octal, Hexadecimal and Binary, signed binary number representation, Floating Point Numbers",
+              "date": "",
+              "links": [
+                {"label":"video lecture1","url":"https://www.youtube.com/watch?v=ZBUthgi4G2w&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=5"},
+                {"label":"video lecture2","url":"https://www.youtube.com/watch?v=urWNNSVMUOI&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=6"},
+                {"label":"video lecture3","url":"https://www.youtube.com/watch?v=Dh0WPwVZF3c&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=7"}
+              ]
+            },
+            {
+              "no": 2,
+              "topic": "Computer Arithmetic: Binary Addition and Subtraction, Ripple carry adder, Carry Lookahead adder",
+              "date": "",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=7pAt45YTHwo&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=8"}]
+            },
+            {"no":3,"topic":"Computer Arithmetic: Multiplication of Binary Numbers, Iterative Algorithm, Booths Algorithm","date":"","links":[]},
+            {
+              "no": 4,
+              "topic": "Computer Arithmetic: Binary Division, Restoring Division Algorithm, Non-Restoring Division Algorithm",
+              "date": "",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=2i3jD5g9l6I&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=10"}]
+            },
+            {
+              "no": 5,
+              "topic": "Arithmetic operations for floating-point numbers, Truncation: Chopping, Von Neumann Rounding, and rounding",
+              "date": "",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=2i3jD5g9l6I&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=10"}]
+            },
+            {
+              "no": 6,
+              "topic": "Compilation Flow: Compiler, Assembler, Linker and Loader",
+              "date": "",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=_hqcui4GTf0&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=15"}]
+            },
+            {
+              "no": 7,
+              "topic": "Virtual Memory: Overlap Problem, Size Problem, Virtual Memory Map, Virtual Address, Physical Address, Segmentation",
+              "date": "",
+              "links": [
+                {"label":"virtual mem","url":"https://www.youtube.com/watch?v=gZLLNPBGznQ&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=32"},
+                {"label":"segmentation","url":"https://www.youtube.com/watch?v=qfiZMD3UWsQ&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=33"}
+              ]
+            },
+            {
+              "no": 8,
+              "topic": "Paging, Page-Tables - Single level, multi-level and Inverted, Translation LookAside Buffer",
+              "date": "",
+              "links": [{"label":"paging","url":"https://www.youtube.com/watch?v=T6x9Xu41XBE&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=34"}]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "itl302-autumn-2024",
+      "title": "Microprocessor 8085 Lab",
+      "code": "ITL302",
+      "session": "Autumn",
+      "year": 2024,
+      "academicYear": "2024-25",
+      "institute": "NIT Srinagar",
+      "instructor": "Dr. Janibul Bashir",
+      "description": "GNUSim8085 simulator, Programs for microprocessor 8085, Using Microprocessor as a control system, Counters using microprocessor 8085."
+    },
+    {
+      "id": "itt250-spring-2024",
+      "title": "Operating Systems",
+      "code": "ITT250",
+      "session": "Spring",
+      "year": 2024,
+      "academicYear": "2023-24",
+      "institute": "NIT Srinagar",
+      "instructor": "Dr. Janibul Bashir",
+      "description": "Introduction, System calls and their implementation, Processes, Process Scheduling, Segmentation, Virtual memory, Threads, Concurrency, File System.",
+      "prerequisites": "Knowledge of C programming (refer to the <i>Head First C</i> book)."
+    },
+    {
+      "id": "itl252-spring-2024",
+      "title": "Operating Systems Lab",
+      "code": "ITL252",
+      "session": "Spring",
+      "year": 2024,
+      "academicYear": "2023-24",
+      "institute": "NIT Srinagar",
+      "instructor": "Dr. Janibul Bashir",
+      "description": "Learning to use linux OS and compiling the same, System call usage, Learning xv6 operating system, shell implementation"
+    },
+    {
+      "id": "phd-14-autumn-2023",
+      "title": "Machine Learning",
+      "code": "PHD 14",
+      "session": "Autumn",
+      "year": 2023,
+      "academicYear": "2023-24",
+      "institute": "NIT Srinagar",
+      "instructor": "Dr. Janibul Bashir",
+      "description": "Introduction to Machine learning, Supervised learning models: Linear regression and its variants, Probabilistic learning models, Logistic Regression, Softmax regression, Regularization, Generative models (GDA), Naive Bayes model, Support Vector Machines and kernels, Neural Networks, Backpropagation, CNNs, RNNs, Unsupervised learning and its learning models (K-means clustering), Reinforcement learning."
+    },
+    {
+      "id": "itt303-autumn-2023",
+      "title": "Computer Organization and Architecture",
+      "code": "ITT303",
+      "session": "Autumn",
+      "year": 2023,
+      "academicYear": "2023-24",
+      "institute": "NIT Srinagar",
+      "instructor": "Dr. Janibul Bashir",
+      "days": "Mon, Tue, Wed, Thur",
+      "description": "Introduction to computer architecture, Language of Bits, Assembly Language, Instruction set Architecture, RISC-V, Basic Processor Design, Pipelining, Computer Arithmetic, and Memory.",
+      "overview": "In this course, we'll study about the architecture and organization of computer systems. We will study about the basic processor designing, pipelining and memory systems.",
+      "playlist": {"label":"Video playlist","url":"https://youtu.be/4lcKj0xnXkg?si=hbXmyrlbsW_dDCjo"},
+      "textbooks": [
+        {"type":"Text Book (TB 1)","title":"Computer Organisation and Architecture","author":"Smruti Ranjan Sarangi"},
+        {"type":"Text Book (TB 2)","title":"Digital Design and Computer Architecture","author":"Harris et al."},
+        {"type":"Reference (R1)","title":"Computer Organisation and Embedded Systems","author":"Carl Hamachar et al."},
+        {"type":"Reference (R2)","title":"Computer Organisation and Design","author":"Patterson et al."}
+      ],
+      "announcements": [
+        {"text":"Classes commenced 01-08-2023.","url":"","label":""},
+        {"text":"Assignment 1 due 15-08-2023.","url":"","label":""},
+        {"text":"Assignment 2: Circuit design (addition, multiplication, division) using Logism/HDL.","url":"","label":""},
+        {"text":"Assignment 3: Program analyzing spatial/temporal locality.","url":"","label":""},
+        {"text":"Quiz 1 scheduled 05-09-2023 at 4:30 PM.","url":"","label":""}
+      ],
+      "units": [
+        {
+          "title": "Introduction to Computer Architecture",
+          "reference": "TB1 Ch.1,3 | R2 Ch.1,2",
+          "lectures": [
+            {
+              "no": 1,
+              "topic": "Course Introduction and Course Structure",
+              "date": "2023-08-01",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=4lcKj0xnXkg&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=1"}]
+            },
+            {
+              "no": 2,
+              "topic": "Levels of Transformation, Cross Compilation",
+              "date": "2023-08-04",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=4lcKj0xnXkg&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=1"}]
+            },
+            {
+              "no": 3,
+              "topic": "What is Architecture and Organization? Computing models, Von Neumann model, Registers",
+              "date": "2023-08-05",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=aFtcgYM1f8Q&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=2"}]
+            },
+            {
+              "no": 5,
+              "topic": "Instruction set Architecture and its components, Microarchitecture and its components",
+              "date": "2023-08-08",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=Pg6G9ZDSnB8&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=3"}]
+            },
+            {
+              "no": 6,
+              "topic": "Addressing modes: Register/Memory direct and indirect modes, AutoIncrement, Autodecrement, Immediate, PC relative",
+              "date": "2023-08-09",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=9r08qpvx76k&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=4"}]
+            }
+          ]
+        },
+        {
+          "title": "Digital Logic: Gates, Registers, Memories",
+          "reference": "TB1 Ch.6 | TB2 Ch.1,2,3,5",
+          "lectures": [
+            {
+              "no": 7,
+              "topic": "Digital Logic: Switching Networks, NMOS and PMOS Transistors, Logic Gates, Combinational Circuits",
+              "date": "2023-08-10",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=chG-isHOE-o&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=17"}]
+            },
+            {
+              "no": 8,
+              "topic": "Digital Logic: Switching Networks, NMOS and PMOS Transistors, Logic Gates",
+              "date": "2023-08-11",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=chG-isHOE-o&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=17"}]
+            },
+            {
+              "no": 9,
+              "topic": "Combinational Circuits such as Multiplexer, Decoder, Multiplexer Logic",
+              "date": "2023-08-14",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=chG-isHOE-o&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=17"}]
+            },
+            {"no":10,"topic":"Programmable Logic Array (PLA), Tristate Buffer","date":"2023-08-18","links":[]},
+            {
+              "no": 11,
+              "topic": "Digital Logic: Sequential Logic, Memory Cells",
+              "date": "2023-08-21",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=IcmtZzhces0&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=17"}]
+            },
+            {
+              "no": 12,
+              "topic": "Digital Logic: Design of a large Memory, Pre-Charging",
+              "date": "2023-08-22",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=IcmtZzhces0&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=17"}]
+            },
+            {
+              "no": 13,
+              "topic": "Digital Logic: DRAM Memory, Refresh Circuit, Concept of a Clock",
+              "date": "2023-08-23",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=IcmtZzhces0&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=17"}]
+            },
+            {"no":14,"topic":"Digital Logic: Controlling the flow of data using clocks","date":"2023-08-24","links":[]}
+          ]
+        },
+        {
+          "title": "RISC-V ISA and Compilation Flow",
+          "reference": "",
+          "lectures": [
+            {
+              "no": 15,
+              "topic": "Introduction to RISC V ISA and Base Integer Version",
+              "date": "2023-08-28",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=pczusEJ8cqM&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=11"}]
+            },
+            {
+              "no": 16,
+              "topic": "RV32I Instructions: R/I Format instructions",
+              "date": "2023-08-30",
+              "links": [
+                {"label":"video lecture1","url":"https://www.youtube.com/watch?v=9VpFdAQ3ToM&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=12"},
+                {"label":"video lecture2","url":"https://www.youtube.com/watch?v=9VpFdAQ3ToM&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=12"}
+              ]
+            },
+            {
+              "no": 17,
+              "topic": "RV32I instructions: S/U Format instructions",
+              "date": "2023-09-01",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=et_QueQxaX4&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=13"}]
+            },
+            {
+              "no": 18,
+              "topic": "RV32I instructions: SB/UJ format instructions, RISCV assembly programs",
+              "date": "2023-09-04",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=ZS_WwzYQDmM&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=14"}]
+            }
+          ]
+        },
+        {
+          "title": "Processor Designing",
+          "reference": "TB1 Ch.8 | R1 Ch.5",
+          "lectures": [
+            {"no":19,"topic":"Von Neumann Model of Computation for a Processor Design","date":"2023-09-05","links":[]},
+            {
+              "no": 20,
+              "topic": "Processor Design: RISC V DataPath, Control Path, Instruction Fetch and Decode Stage",
+              "date": "2023-09-06",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=oWUNB3u73Cs&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=19"}]
+            },
+            {
+              "no": 21,
+              "topic": "Processor Design: Execute, Memory Access, and Register Write-back Stage",
+              "date": "2023-09-11",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=elwe-ZMQaVg&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=20"}]
+            },
+            {
+              "no": 22,
+              "topic": "Processor Design: Design of Control Path, Hardwired and Microprogrammed Control",
+              "date": "2023-09-12",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=qbZQ-YqPi_c&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=21"}]
+            },
+            {
+              "no": 23,
+              "topic": "Single-Cycle and Multi-Cycle Processors, Thermal Breakdown, Performance Equation",
+              "date": "2023-09-13",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=EayIuLNBukQ&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=22"}]
+            }
+          ]
+        },
+        {
+          "title": "Processor Pipelining",
+          "reference": "TB1 Ch.9 | R1 Ch.6",
+          "lectures": [
+            {
+              "no": 24,
+              "topic": "Processor Pipelining: Uniform Pipeline, Ideal Pipeline, Pipeline Diagram, 5-stage pipeline",
+              "date": "2023-09-18",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=zpxmj1L9Ank&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=24"}]
+            },
+            {
+              "no": 25,
+              "topic": "Pipeline Hazards: Data Hazard, Control Hazard, and Structural Hazard",
+              "date": "2023-09-19",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=jh90SK2VEbM&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=25"}]
+            },
+            {
+              "no": 26,
+              "topic": "Handling RAW Hazards: Software Solution, Dependency-Check Logic, and Scoreboarding",
+              "date": "2023-10-09",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=HtuyoRRWNxo&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=26"}]
+            },
+            {
+              "no": 27,
+              "topic": "Handling Control Hazards - Stalling Pipeline, Delayed Branching, Branch Prediction",
+              "date": "2023-10-10",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=79_7s0NJ0RA&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=27"}]
+            },
+            {
+              "no": 28,
+              "topic": "Pipeline Hazards Summary | Precise interrupts | Performance Evaluation",
+              "date": "2023-10-11",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=aMEzbfekSLY&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=28"}]
+            }
+          ]
+        },
+        {
+          "title": "Memory System",
+          "reference": "TB1 Ch.10",
+          "lectures": [
+            {"no":29,"topic":"Introduction to Memories and Need of a Memory","date":"2023-10-16","links":[]},
+            {"no":30,"topic":"Memory Interleaving: Channels, Ranks, Banks and Memory Arrays","date":"2023-10-17","links":[]},
+            {
+              "no": 31,
+              "topic": "Memory System: On-chip and Off-chip Memory, Principle of Locality, Need of Caches",
+              "date": "2023-10-18",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=bWTwp_AoTjU&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=29"}]
+            },
+            {
+              "no": 32,
+              "topic": "Cache Mapping Techniques: Fully Associative, Direct Mapping, and Set Associative",
+              "date": "2023-10-19",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=La2N4XEhai8&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=30"}]
+            },
+            {"no":33,"topic":"Cache Operations, Write-back, and Write-Through Cache","date":"2023-10-20","links":[]},
+            {
+              "no": 34,
+              "topic": "Cache Misses: Compulsory, Capacity, and Conflict Misses, Cache Optimization",
+              "date": "2023-10-25",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=0tB3kaAE4iY&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=31"}]
+            },
+            {"no":35,"topic":"Tutorial related to Caches and Pipelining","date":"2023-10-26","links":[]}
+          ]
+        },
+        {
+          "title": "Multiprocessor Systems",
+          "reference": "TB1 Ch.11",
+          "lectures": [
+            {
+              "no": 36,
+              "topic": "Introduction to Multiprocessors, Asymmetric and Symmetric Multiprocessing, Multicores",
+              "date": "2023-10-30",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=qiNCw_liTPA&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=35"}]
+            },
+            {
+              "no": 37,
+              "topic": "Flynn's classification: SISD, SIMD, MISD, MIMD, Multithreading",
+              "date": "2023-10-31",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=A9XPm1JuE-M&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=36"}]
+            },
+            {"no":38,"topic":"Amdhal's Law, Utilization, Redundancy and Efficiency","date":"2023-11-01","links":[]},
+            {"no":39,"topic":"Consistency: Memory Ordering Issues in Multiprocessor Systems","date":"2023-11-02","links":[]},
+            {"no":39,"topic":"Memory Models: Sequential Consistency, Total Store Order","date":"2023-11-06","links":[]},
+            {"no":40,"topic":"Coherence Issues in Multiprocessor Systems","date":"2023-11-07","links":[]}
+          ]
+        },
+        {
+          "title": "Language of Bits and Computer Arithmetic (TB-Chapter 2, 3, R-Chapter 1, 9)",
+          "selfReading": true,
+          "reference": "",
+          "lectures": [
+            {
+              "no": 1,
+              "topic": "Representation of Numbers in Decimal, Octal, Hexadecimal and Binary, signed binary number representation, Floating Point Numbers",
+              "date": "",
+              "links": [
+                {"label":"video lecture1","url":"https://www.youtube.com/watch?v=ZBUthgi4G2w&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=5"},
+                {"label":"video lecture2","url":"https://www.youtube.com/watch?v=urWNNSVMUOI&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=6"},
+                {"label":"video lecture3","url":"https://www.youtube.com/watch?v=Dh0WPwVZF3c&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=7"}
+              ]
+            },
+            {
+              "no": 2,
+              "topic": "Computer Arithmetic: Binary Addition and Subtraction, Ripple carry adder, Carry Lookahead adder",
+              "date": "",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=7pAt45YTHwo&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=8"}]
+            },
+            {
+              "no": 3,
+              "topic": "Computer Arithmetic: Multiplication of Binary Numbers, Iterative Algorithm, Booths Algorithm",
+              "date": "",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=2i3jD5g9l6I&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=10"}]
+            },
+            {
+              "no": 4,
+              "topic": "Computer Arithmetic: Binary Division, Restoring Division Algorithm, Non-Restoring Division Algorithm",
+              "date": "",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=2i3jD5g9l6I&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=10"}]
+            },
+            {
+              "no": 5,
+              "topic": "Arithmetic operations for floating-point numbers, Truncation: Chopping, Von Neumann Rounding, and rounding",
+              "date": "",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=2i3jD5g9l6I&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=10"}]
+            },
+            {
+              "no": 6,
+              "topic": "Compilation Flow: Compiler, Assembler, Linker and Loader",
+              "date": "",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=_hqcui4GTf0&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=15"}]
+            },
+            {
+              "no": 7,
+              "topic": "Virtual Memory: Overlap Problem, Size Problem, Virtual Memory Map, Virtual Address, Physical Address, Segmentation",
+              "date": "",
+              "links": [
+                {"label":"virtual mem","url":"https://www.youtube.com/watch?v=gZLLNPBGznQ&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=32"},
+                {"label":"segmentation","url":"https://www.youtube.com/watch?v=qfiZMD3UWsQ&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=33"}
+              ]
+            },
+            {
+              "no": 8,
+              "topic": "Paging, Page-Tables - Single level, multi-level and Inverted, Translation LookAside Buffer",
+              "date": "",
+              "links": [{"label":"paging","url":"https://www.youtube.com/watch?v=T6x9Xu41XBE&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=34"}]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "itl302-autumn-2023",
+      "title": "Microprocessor 8085 Lab",
+      "code": "ITL302",
+      "session": "Autumn",
+      "year": 2023,
+      "academicYear": "2023-24",
+      "institute": "NIT Srinagar",
+      "instructor": "Dr. Janibul Bashir",
+      "description": "GNUSim8085 simulator, Programs for microprocessor 8085, Using Microprocessor as a control system, Counters using microprocessor 8085."
+    },
+    {
+      "id": "phd-14-spring-2023",
+      "title": "Machine Learning",
+      "code": "PHD 14",
+      "session": "Spring",
+      "year": 2023,
+      "academicYear": "2022-23",
+      "institute": "NIT Srinagar",
+      "instructor": "Dr. Janibul Bashir",
+      "description": "Introduction to Machine learning, Supervised learning models: Linear regression and its variants, Probabilistic learning models, Logistic Regression, Softmax regression, Regularization, Generative models (GDA), Naive Bayes model, NonSupport Vector Machines and kernels, Neural Networks, Backpropagation, CNNs, RNNs, Unsupervised learning and its learning models (K-means clustering), Reinforcement learning."
+    },
+    {
+      "id": "itt250-spring-2023",
+      "title": "Operating Systems",
+      "code": "ITT250",
+      "session": "Spring",
+      "year": 2023,
+      "academicYear": "2022-23",
+      "institute": "NIT Srinagar",
+      "instructor": "Dr. Janibul Bashir",
+      "description": "Introduction, System calls and their implementation, Processes, Process Scheduling, Segmentation, Virtual memory, Threads, Concurrency, File System.",
+      "prerequisites": "Knowledge of C programming (refer to the <i>Head First C</i> book)."
+    },
+    {
+      "id": "itl252-spring-2023",
+      "title": "Operating Systems Lab",
+      "code": "ITL252",
+      "session": "Spring",
+      "year": 2023,
+      "academicYear": "2022-23",
+      "institute": "NIT Srinagar",
+      "instructor": "Dr. Janibul Bashir",
+      "description": "Learning to use linux OS and compiling the same, System call usage, Learning xv6 operating system, shell implementation"
+    },
+    {
+      "id": "phd-14-autumn-2022",
+      "title": "Machine Learning",
+      "code": "PHD 14",
+      "session": "Autumn",
+      "year": 2022,
+      "academicYear": "2022-23",
+      "institute": "NIT Srinagar",
+      "instructor": "Dr. Janibul Bashir",
+      "description": "Introduction to Machine learning, Supervised learning models: Linear regression and its variants, Probabilistic learning models, Logistic Regression, Softmax regression, Regularization, Generative models (GDA), Naive Bayes model, Support Vector Machines and kernels, Neural Networks, Backpropagation, CNNs, RNNs, Unsupervised learning and its learning models (K-means clustering), Reinforcement learning."
+    },
+    {
+      "id": "itt303-autumn-2022",
+      "title": "Computer Organization and Architecture",
+      "code": "ITT303",
+      "session": "Autumn",
+      "year": 2022,
+      "academicYear": "2022-23",
+      "institute": "NIT Srinagar",
+      "instructor": "Dr. Janibul Bashir",
+      "days": "Mon, Wed, Thur, Fri (12:00 PM - 01:00 PM)",
+      "description": "Introduction to computer architecture, Language of Bits, Assembly Language, Instruction set Architecture, RISC-V, Basic Processor Design, Pipelining, Computer Arithmetic, and Memory.",
+      "overview": "In this course, we'll study about the architecture and organization of computer systems. We will study about the basic processor designing, pipelining and memory systems.",
+      "playlist": {"label":"Video playlist","url":"https://www.youtube.com/watch?v=4lcKj0xnXkg&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT"},
+      "textbooks": [
+        {"type":"Text Book (TB)","title":"Computer Organisation and Architecture","author":"Smruti Ranjan Sarangi"},
+        {"type":"Reference (R1)","title":"Computer Organisation and Embedded Systems","author":"Carl Hamachar et al."},
+        {"type":"Reference (R2)","title":"Computer Organisation and Design","author":"Patterson et al."}
+      ],
+      "announcements": [
+        {"text":"Classes begin 03-08-2022.","url":"","label":""},
+        {"text":"Assignment 1 released 04-08-2022.","url":"","label":""},
+        {"text":"Design single-cycle processor using HDL.","url":"","label":""}
+      ],
+      "units": [
+        {
+          "title": "Introduction to Computer Architecture",
+          "reference": "TB Ch.1,3 | R2 Ch.1,2",
+          "lectures": [
+            {
+              "no": 1,
+              "topic": "Course Introduction and Structure",
+              "date": "2022-08-03",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=4lcKj0xnXkg&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=1"}]
+            },
+            {
+              "no": 2,
+              "topic": "Levels of Transformation, Cross Compilation",
+              "date": "2022-08-04",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=4lcKj0xnXkg&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=1"}]
+            },
+            {
+              "no": 3,
+              "topic": "Architecture vs Organization; Von Neumann Model; Registers",
+              "date": "2022-08-05",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=aFtcgYM1f8Q&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=2"}]
+            },
+            {
+              "no": 4,
+              "topic": "Control/DataFlow Models; Memory Organization; Load-Store Architectures",
+              "date": "2022-08-08",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=aFtcgYM1f8Q&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=2"}]
+            },
+            {
+              "no": 5,
+              "topic": "Instruction Set Architecture &amp; Microarchitecture Components",
+              "date": "2022-08-10",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=Pg6G9ZDSnB8&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=3"}]
+            },
+            {
+              "no": 6,
+              "topic": "Addressing Modes (Direct, Indirect, AutoIncrement, PC-relative, Base-Index)",
+              "date": "2022-08-11",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=9r08qpvx76k&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=4"}]
+            }
+          ]
+        },
+        {
+          "title": "Language of Bits and Computer Arithmetic",
+          "reference": "TB Ch.2,3 | R Ch.1,9",
+          "lectures": [
+            {
+              "no": 7,
+              "topic": "Number Representation (Decimal, Octal, Hex, Binary); Signed Numbers; Floating Point",
+              "date": "2022-08-12",
+              "links": [
+                {"label":"video 1","url":"https://www.youtube.com/watch?v=ZBUthgi4G2w&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=5"},
+                {"label":"video 2","url":"https://www.youtube.com/watch?v=urWNNSVMUOI&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=6"},
+                {"label":"video 3","url":"https://www.youtube.com/watch?v=Dh0WPwVZF3c&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=7"}
+              ]
+            },
+            {
+              "no": 8,
+              "topic": "Binary Addition/Subtraction; Ripple Carry Adder; Carry Lookahead Adder",
+              "date": "2022-08-17",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=7pAt45YTHwo&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=8"}]
+            },
+            {
+              "no": 9,
+              "topic": "Binary Multiplication; Iterative Algorithm; Booth's Algorithm",
+              "date": "2022-08-18",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=7pAt45YTHwo&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=8"}]
+            },
+            {
+              "no": 10,
+              "topic": "Binary Division; Restoring &amp; Non-Restoring Algorithms",
+              "date": "2022-08-22",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=2i3jD5g9l6I&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=10"}]
+            },
+            {
+              "no": 11,
+              "topic": "Floating-Point Arithmetic; Truncation &amp; Rounding Methods",
+              "date": "2022-08-24",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=2i3jD5g9l6I&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=10"}]
+            }
+          ]
+        },
+        {
+          "title": "RISC-V ISA and Compilation Flow",
+          "reference": "RISC-V Documentation",
+          "lectures": [
+            {
+              "no": 12,
+              "topic": "Introduction to RISC-V ISA and Base Integer Version",
+              "date": "2022-08-25",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=pczusEJ8cqM&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=11"}]
+            },
+            {
+              "no": 13,
+              "topic": "RV32I Instructions: R/I/S Format Instructions",
+              "date": "2022-08-25",
+              "links": [
+                {"label":"video 1","url":"https://www.youtube.com/watch?v=pczusEJ8cqM&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=11"},
+                {"label":"video 2","url":"https://www.youtube.com/watch?v=9VpFdAQ3ToM&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=12"}
+              ]
+            },
+            {
+              "no": 14,
+              "topic": "RV32I: U/SB/UJ Format Instructions; RISC-V Assembly Programs",
+              "date": "2022-08-26",
+              "links": [
+                {"label":"video 1","url":"https://www.youtube.com/watch?v=et_QueQxaX4&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=13"},
+                {"label":"video 2","url":"https://www.youtube.com/watch?v=ZS_WwzYQDmM&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=14"}
+              ]
+            },
+            {
+              "no": 15,
+              "topic": "Compilation Flow: Compiler, Assembler, Linker, Loader",
+              "date": "2022-08-29",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=_hqcui4GTf0&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=15"}]
+            }
+          ]
+        },
+        {
+          "title": "Digital Logic: Gates, Registers, and Memories",
+          "reference": "TB Ch.6",
+          "lectures": [
+            {
+              "no": 16,
+              "topic": "Digital Logic: Transistors, Gates, Combinational Circuits",
+              "date": "2022-08-30",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=chG-isHOE-o&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=17"}]
+            },
+            {
+              "no": 17,
+              "topic": "Sequential Logic, Registers, SRAM Memories",
+              "date": "2022-09-01",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=IcmtZzhces0&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=17"}]
+            },
+            {
+              "no": 18,
+              "topic": "SRAM Arrays, DRAM, Refresh Logic, ROM, PROM",
+              "date": "2022-09-05",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=hGI9cTlpRJw&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=18"}]
+            }
+          ]
+        },
+        {
+          "title": "Processor Designing",
+          "reference": "TB Ch.8 | R Ch.5",
+          "lectures": [
+            {
+              "no": 19,
+              "topic": "RISC-V DataPath, Control Path, Fetch/Decode Stages",
+              "date": "2022-09-12",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=oWUNB3u73Cs&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=19"}]
+            },
+            {
+              "no": 20,
+              "topic": "Decode, Execute, Memory Access, Write-back Stages",
+              "date": "2022-09-14",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=elwe-ZMQaVg&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=20"}]
+            },
+            {
+              "no": 21,
+              "topic": "Control Path Design; Hardwired &amp; Microprogrammed Control; Microprogramming Styles",
+              "date": "2022-09-16",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=qbZQ-YqPi_c&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=21"}]
+            }
+          ]
+        },
+        {
+          "title": "Processor Pipelining",
+          "reference": "TB Ch.9 | R Ch.6",
+          "lectures": [
+            {
+              "no": 22,
+              "topic": "Single-Cycle vs Multi-Cycle Processors; Performance Equation",
+              "date": "2022-09-19",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=EayIuLNBukQ&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=22"}]
+            },
+            {
+              "no": 23,
+              "topic": "Uniform Pipeline, Ideal Pipeline, 5-Stage Pipeline",
+              "date": "2022-09-21",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=zpxmj1L9Ank&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=24"}]
+            },
+            {
+              "no": 24,
+              "topic": "Pipeline Hazards: Data, Control, Structural",
+              "date": "2022-10-05",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=jh90SK2VEbM&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=25"}]
+            },
+            {
+              "no": 25,
+              "topic": "Handling RAW Hazards: Software Solutions, Dependency-Check, Scoreboarding",
+              "date": "2022-10-06",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=HtuyoRRWNxo&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=26"}]
+            },
+            {
+              "no": 26,
+              "topic": "Hardware Solution: Data Forwarding",
+              "date": "2022-10-07",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=kHxP9rb_CEU&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=26"}]
+            },
+            {
+              "no": 27,
+              "topic": "Control Hazard Handling: Stalling, Delayed Branching, Branch Prediction",
+              "date": "2022-10-10",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=79_7s0NJ0RA&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=27"}]
+            },
+            {
+              "no": 28,
+              "topic": "Pipeline Hazards Summary; Precise Interrupts; Performance Evaluation",
+              "date": "2022-10-12",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=aMEzbfekSLY&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=28"}]
+            }
+          ]
+        },
+        {
+          "title": "Memory System",
+          "reference": "TB Ch.10",
+          "lectures": [
+            {
+              "no": 29,
+              "topic": "On-chip/Off-chip Memory, Locality Principle, Cache Necessity",
+              "date": "2022-10-13",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=bWTwp_AoTjU&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=29"}]
+            },
+            {
+              "no": 30,
+              "topic": "Cache Mapping: Direct Mapping",
+              "date": "2022-10-17",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=La2N4XEhai8&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=30"}]
+            },
+            {
+              "no": 31,
+              "topic": "Cache Mapping: Fully Associative, Set Associative",
+              "date": "2022-10-18",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=La2N4XEhai8&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=30"}]
+            },
+            {
+              "no": 32,
+              "topic": "Cache Operations, Write Policies, Cache Misses, Optimization Techniques",
+              "date": "2022-10-19",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=0tB3kaAE4iY&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=31"}]
+            },
+            {
+              "no": 33,
+              "topic": "Virtual Memory: Segmentation Model",
+              "date": "2022-10-31",
+              "links": [
+                {"label":"virtual memory","url":"https://www.youtube.com/watch?v=gZLLNPBGznQ&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=32"},
+                {"label":"segmentation","url":"https://www.youtube.com/watch?v=qfiZMD3UWsQ&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=33"}
+              ]
+            },
+            {
+              "no": 34,
+              "topic": "Paging, Multi-level Page Tables, Translation Lookaside Buffer",
+              "date": "2022-11-03",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=T6x9Xu41XBE&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=34"}]
+            }
+          ]
+        },
+        {
+          "title": "Multi-Processor Systems",
+          "reference": "TB Ch.11",
+          "lectures": [
+            {
+              "no": 35,
+              "topic": "Introduction to Multiprocessors, Symmetric/Asymmetric MP, Coupling Models, Multicores",
+              "date": "2022-11-04",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=qiNCw_liTPA&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=35"}]
+            },
+            {
+              "no": 36,
+              "topic": "Flynn's Classification (SISD, SIMD, MISD, MIMD); Multithreading Types",
+              "date": "2022-11-07",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=A9XPm1JuE-M&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=36"}]
+            },
+            {"no":37,"topic":"MIMD Systems: Coherence and Consistency Models","date":"2022-11-14","links":[]},
+            {"no":38,"topic":"Cache Coherence: Snoopy &amp; Directory-Based Protocols","date":"2022-11-16","links":[]},
+            {"no":39,"topic":"Interconnection Networks: Bandwidth, Diameter, Topologies","date":"2022-11-17","links":[]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "itl252-spring-2022",
+      "title": "Operating Systems Lab",
+      "code": "ITL252",
+      "session": "Spring",
+      "year": 2022,
+      "academicYear": "2021-22",
+      "institute": "NIT Srinagar",
+      "instructor": "Dr. Janibul Bashir",
+      "description": "Learning to use linux OS and compiling the same, System call usage, Learning xv6 operating system, shell implementation"
+    },
+    {
+      "id": "phd-14-spring-2022",
+      "title": "Machine Learning",
+      "code": "PHD 14",
+      "session": "Spring",
+      "year": 2022,
+      "academicYear": "2021-22",
+      "institute": "NIT Srinagar",
+      "instructor": "Dr. Janibul Bashir",
+      "description": "Introduction to Machine learning, Supervised learning models: Linear regression and its variants, Probabilistic learning models, Logistic Regression, Softmax regression, Regularization, Generative models (GDA), Naive Bayes model, Support Vector Machines and kernels, Neural Networks, Backpropagation, CNNs, RNNs, Unsupervised learning and its learning models (K-means clustering), Reinforcement learning."
+    },
+    {
+      "id": "itt250-spring-2022",
+      "title": "Operating Systems",
+      "code": "ITT250",
+      "session": "Spring",
+      "year": 2022,
+      "academicYear": "2021-22",
+      "institute": "NIT Srinagar",
+      "instructor": "Dr. Janibul Bashir",
+      "description": "Introduction, System calls and their implementation, Processes, Process Scheduling, Segmentation, Virtual memory, Threads, Concurrency, File System."
+    },
+    {
+      "id": "itl302-autumn-2021",
+      "title": "Microprocessor 8085 Lab",
+      "code": "ITL302",
+      "session": "Autumn",
+      "year": 2021,
+      "academicYear": "2021-22",
+      "institute": "NIT Srinagar",
+      "instructor": "Dr. Janibul Bashir",
+      "description": "GNUSim8085 simulator, Programs for microprocessor 8085, Using Microprocessor as a control system, Counters using microprocessor 8085."
+    },
+    {
+      "id": "itt302-autumn-2021",
+      "title": "Microprocessor 8085",
+      "code": "ITT302",
+      "session": "Autumn",
+      "year": 2021,
+      "academicYear": "2021-22",
+      "institute": "NIT Srinagar",
+      "instructor": "Dr. Janibul Bashir",
+      "description": "General introduction to microprocessors, Instruction set architecture, 8085 programming, Memory and I/O interfacing, Interrupts, and microprocessor applications."
+    },
+    {
+      "id": "itt303-autumn-2021",
+      "title": "Computer Organization and Architecture",
+      "code": "ITT303",
+      "session": "Autumn",
+      "year": 2021,
+      "academicYear": "2021-22",
+      "institute": "NIT Srinagar",
+      "instructor": "Dr. Janibul Bashir",
+      "days": "Online",
+      "description": "Introduction to computer architecture, Language of Bits, Assembly Language, Instruction set Architecture, RISC-V, Basic Processor Design, Pipelining, Computer Arithmetic, and Memory.",
+      "overview": "In this course, we'll study about the architecture and organization of computer systems. We will study about the basic processor designing, pipelining and memory systems.",
+      "playlist": {"label":"Video playlist","url":"https://www.youtube.com/playlist?list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT"},
+      "textbooks": [
+        {"type":"Text Book (TB)","title":"Computer Organisation and Architecture","author":"Smruti Ranjan Sarangi"},
+        {"type":"Reference (R1)","title":"Computer Organisation and Embedded Systems","author":"Carl Hamachar et al."},
+        {"type":"Reference (R2)","title":"Computer Organisation and Design","author":"Patterson et al."}
+      ],
+      "announcements": [
+        {"text":"Assignment 1 has been released on GradeScope [August 19, 2021].","url":"","label":""},
+        {"text":"Assignment 2 has been released on Gradescope [August 30, 2021].","url":"","label":""},
+        {"text":"Midterm Results have been shared with all the students [October 28, 2021].","url":"","label":""},
+        {"text":"Assignment 3 has been released on Gradescope [November 03, 2021].","url":"","label":""}
+      ],
+      "units": [
+        {
+          "title": "Introduction",
+          "reference": "TB-Chapter 1, 3, R2-Chapter 1,2",
+          "lectures": [
+            {
+              "no": 1,
+              "topic": "Course Introduction and Course Structure",
+              "date": "2021-08-02",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=4lcKj0xnXkg&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=1"}]
+            },
+            {
+              "no": 2,
+              "topic": "What is Architecture and Organization? Von Neumann model, Registers, Control and Data flow model, Assembly language, Memory and data representation",
+              "date": "2021-08-04",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=aFtcgYM1f8Q&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=2"}]
+            },
+            {
+              "no": 3,
+              "topic": "Instruction Set Architecture and its features, ISA Components: Instructions and memory, Registers and Register architectures",
+              "date": "2021-08-06",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=Pg6G9ZDSnB8&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=3"}]
+            },
+            {
+              "no": 4,
+              "topic": "Addressing Modes: Register/Memory direct and indirect modes, AutoIncrement, Autodecrement, Immediate, PC relative, and base-index offset",
+              "date": "2021-08-09",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=9r08qpvx76k&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=4"}]
+            }
+          ]
+        },
+        {
+          "title": "Language of Bits and Computer Arithmetic",
+          "reference": "TB-Chapter 2, 3, R-Chapter 1, 9",
+          "lectures": [
+            {
+              "no": 5,
+              "topic": "Language of Bits: Number system, Decimal to Binary Conversion",
+              "date": "2021-08-11",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=ZBUthgi4G2w&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=5"}]
+            },
+            {
+              "no": 6,
+              "topic": "Binary Representation of signed numbers: Sign-magnitude, 1s complement, and 2s complement representation",
+              "date": "2021-08-13",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=urWNNSVMUOI&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=6"}]
+            },
+            {
+              "no": 7,
+              "topic": "Binary Representation of Floating-Point numbers: IEEE754 representation, Normal and Denormal Floating-point numbers",
+              "date": "2021-08-16",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=Dh0WPwVZF3c&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=7"}]
+            },
+            {
+              "no": 8,
+              "topic": "Computer Arithmetic: Binary Addition and Subtraction, Ripple carry adder, Carry Lookahead adder",
+              "date": "2021-08-18",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=7pAt45YTHwo&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=8"}]
+            },
+            {
+              "no": 9,
+              "topic": "Computer Arithmetic: Binary Multiplication, Iterative Algorithm, and Booths Algorithm",
+              "date": "2021-08-23",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=EhX7sG2uaV0&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=9"}]
+            },
+            {
+              "no": 10,
+              "topic": "Computer Arithmetic: Binary Division, Restoring Division Algorithm, Non-Restoring Division Algorithm, Arithmetic operations for floating-point numbers, Truncation: Chopping, Von Neumann Rounding, and rounding",
+              "date": "2021-08-25",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=2i3jD5g9l6I&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=10"}]
+            }
+          ]
+        },
+        {
+          "title": "RISC-V ISA and compilation flow",
+          "reference": "Reference: RISC-V online documentation",
+          "lectures": [
+            {
+              "no": 11,
+              "topic": "RISCV ISA: Features, RV32I Verson, Instruction Fomats, and R-Format Instructions",
+              "date": "2021-08-27",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=pczusEJ8cqM&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=11"}]
+            },
+            {
+              "no": 12,
+              "topic": "RISCV ISA: I-Format Instructions, S-Format Instructions",
+              "date": "2021-08-31",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=9VpFdAQ3ToM&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=12"}]
+            },
+            {
+              "no": 13,
+              "topic": "RISCV ISA: U-Format Instructions, SB-Format Instructions, and UJ-Format Instructions",
+              "date": "2021-09-06",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=et_QueQxaX4&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=13"}]
+            },
+            {
+              "no": 14,
+              "topic": "Understanding RISCV with programs",
+              "date": "2021-09-08",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=ZS_WwzYQDmM&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=14"}]
+            },
+            {
+              "no": 15,
+              "topic": "Compilation Flow: Compiler, Assembler, Linker and Loader",
+              "date": "2021-09-10",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=_hqcui4GTf0&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=15"}]
+            }
+          ]
+        },
+        {
+          "title": "Digital logic: Gates, Registers, and Memories",
+          "reference": "Reference: TB Chapter 6",
+          "lectures": [
+            {
+              "no": 16,
+              "topic": "Digital Logic: Switching Networks, NMOS and PMOS Transistors, Logic Gates, Combinational Circuits",
+              "date": "2021-09-13",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=chG-isHOE-o&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=16"}]
+            },
+            {
+              "no": 17,
+              "topic": "Digital Logic: Combinational Logic, Sequential Logic, Registers, SRAM memories",
+              "date": "2021-09-16",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=IcmtZzhces0&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=17"}]
+            },
+            {
+              "no": 18,
+              "topic": "Digital Logic: SRAM Arrays, DRAM Memory, Refresh Logic, ROM, PROM",
+              "date": "2021-09-20",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=hGI9cTlpRJw&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=18"}]
+            }
+          ]
+        },
+        {
+          "title": "Processor Designing",
+          "reference": "TB-Chapter 8, R-Chapter 5",
+          "lectures": [
+            {
+              "no": 19,
+              "topic": "Processor Design: RISC V DataPath, Control Path, Fetch Stage, and Decode Stage",
+              "date": "2021-09-23",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=oWUNB3u73Cs&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=19"}]
+            },
+            {
+              "no": 20,
+              "topic": "Processor Design: Decode, Execute, Memory Access, and Register Writeback Stage",
+              "date": "2021-09-25",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=elwe-ZMQaVg&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=20"}]
+            },
+            {
+              "no": 21,
+              "topic": "Processor Design: Design of Control Path, Hardwired and Microprogrammed Control, Horizontal and Vertical Microprogramming",
+              "date": "2021-09-27",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=qbZQ-YqPi_c&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=21"}]
+            }
+          ]
+        },
+        {
+          "title": "Processor Pipelining",
+          "reference": "TB-Chapter 9, R-Chapter 6",
+          "lectures": [
+            {
+              "no": 22,
+              "topic": "Single-Cycle and Multi-Cycle Processors, Thermal Breakdown, Performance Equation",
+              "date": "2021-10-11",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=EayIuLNBukQ&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=22"}]
+            },
+            {
+              "no": 23,
+              "topic": "Processor Pipelining: Uniform Pipeline, Ideal Pipeline, Pipeline Diagram, 5-stage pipeline",
+              "date": "2021-10-13",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=zpxmj1L9Ank&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=23"}]
+            },
+            {
+              "no": 24,
+              "topic": "Pipeline Hazards: Data Hazard, Control Hazard, and Structural Hazard",
+              "date": "2021-10-15",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=jh90SK2VEbM&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=24"}]
+            },
+            {
+              "no": 25,
+              "topic": "Handling RAW Hazards: Software Solution, Dependency-Check Logic, and Scoreboarding",
+              "date": "2021-10-19",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=HtuyoRRWNxo&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=25"}]
+            },
+            {
+              "no": 26,
+              "topic": "Hardware Solution for handling RAW Dependency - Data Forwarding",
+              "date": "2021-10-25",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=kHxP9rb_CEU&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=26"}]
+            },
+            {
+              "no": 27,
+              "topic": "Handling Control Hazards - Stalling Pipeline, Delayed Branching, Branch Prediction",
+              "date": "2021-10-28",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=79_7s0NJ0RA&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=27"}]
+            },
+            {
+              "no": 28,
+              "topic": "Pipeline Hazards Summary | Precise interrupts | Performance Evaluation",
+              "date": "2021-11-01",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=aMEzbfekSLY&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=28"}]
+            }
+          ]
+        },
+        {
+          "title": "Memory System",
+          "reference": "TB-Chapter 10",
+          "lectures": [
+            {
+              "no": 29,
+              "topic": "Memory System: On-chip and Off-chip Memory, Principle of Locality, Need of Caches",
+              "date": "2021-11-03",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=bWTwp_AoTjU&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=29"}]
+            },
+            {
+              "no": 30,
+              "topic": "Cache Mapping Techniques: Direct Mapping, Fully Associative Mapping, and Set Associative Mapping",
+              "date": "2021-11-08",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=La2N4XEhai8&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=30"}]
+            },
+            {
+              "no": 31,
+              "topic": "Cache Operations, Write-back, and Write-Through Cache, Cache Misses: Compulsory, Capacity, and Conflict Misses, Cache Optimizations: Write Buffer, and Early restart",
+              "date": "2021-11-11",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=0tB3kaAE4iY&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=31"}]
+            },
+            {
+              "no": 32,
+              "topic": "Virtual Memory: Overlap Problem, Size Problem, Virtual Memory Map, Virtual Address, Physical Address",
+              "date": "2021-11-15",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=gZLLNPBGznQ&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=32"}]
+            },
+            {
+              "no": 33,
+              "topic": "Page Tables: Single Level, Two Level, and Inverted Page Table, TLB, Swap Space, MMU",
+              "date": "2021-11-18",
+              "links": [{"label":"video","url":"https://www.youtube.com/watch?v=T6x9Xu41XBE&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT&index=33"}]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it-e20-spring-2021",
+      "title": "Theory of Computation",
+      "code": "IT E20",
+      "session": "Spring",
+      "year": 2021,
+      "academicYear": "2020-21",
+      "institute": "NIT Srinagar",
+      "instructor": "Dr. Janibul Bashir",
+      "description": "Introduction to computation, Mathematical Preliminaries, Languages, Grammars, Finite State Automata, Push Down Automata, Context-Free Grammars, Turing Machines, Enumerability, Decidability, and Complexity theory."
+    },
+    {
+      "id": "it-e19-spring-2021",
+      "title": "Distributed Systems",
+      "code": "IT E19",
+      "session": "Spring",
+      "year": 2021,
+      "academicYear": "2020-21",
+      "institute": "NIT Srinagar",
+      "instructor": "Dr. Janibul Bashir",
+      "description": "Introduction to distributed systems, Goals and Issues of the Distributed systems, Failures in Distributed systems, Synchronization mechanisms, Physical and Logical Clocks, Mutual exclusion and election algorithms, Distributed system security."
+    },
+    {
+      "id": "computer-organization-and-architecture-autumn-2020",
+      "title": "Computer Organization and Architecture",
+      "session": "Autumn",
+      "year": 2020,
+      "academicYear": "2020-21",
+      "institute": "NIT Srinagar",
+      "instructor": "Dr. Janibul Bashir"
+    },
+    {
+      "id": "microprocessor-8085-autumn-2020",
+      "title": "Microprocessor 8085",
+      "session": "Autumn",
+      "year": 2020,
+      "academicYear": "2020-21",
+      "institute": "NIT Srinagar",
+      "instructor": "Dr. Janibul Bashir"
+    },
+    {
+      "id": "computer-programming-autumn-2020",
+      "title": "Computer Programming",
+      "session": "Autumn",
+      "year": 2020,
+      "academicYear": "2020-21",
+      "institute": "NIT Srinagar",
+      "instructor": "Dr. Janibul Bashir"
+    },
+    {
+      "id": "quantum-computing-autumn-2020",
+      "title": "Quantum Computing",
+      "session": "Autumn",
+      "year": 2020,
+      "academicYear": "2020-21",
+      "institute": "ABV-IIITM Gwalior",
+      "instructor": "Dr. Janibul Bashir"
+    },
+    {
+      "id": "distributed-computing-spring-2020",
+      "title": "Distributed Computing",
+      "session": "Spring",
+      "year": 2020,
+      "academicYear": "2019-20",
+      "institute": "NIT Srinagar",
+      "instructor": "Dr. Janibul Bashir"
+    },
+    {
+      "id": "computer-organization-and-architecture-spring-2020",
+      "title": "Computer Organization and Architecture",
+      "session": "Spring",
+      "year": 2020,
+      "academicYear": "2019-20",
+      "institute": "NIT Srinagar",
+      "instructor": "Dr. Janibul Bashir"
+    },
+    {
+      "id": "theory-of-computation-autumn-2019",
+      "title": "Theory of Computation",
+      "session": "Autumn",
+      "year": 2019,
+      "academicYear": "2019-20",
+      "institute": "NIT Srinagar",
+      "instructor": "Dr. Janibul Bashir"
+    },
+    {
+      "id": "computer-organization-and-architecture-autumn-2019",
+      "title": "Computer Organization and Architecture",
+      "session": "Autumn",
+      "year": 2019,
+      "academicYear": "2019-20",
+      "institute": "NIT Srinagar",
+      "instructor": "Dr. Janibul Bashir"
+    },
+    {
+      "id": "computer-organization-and-architecture-spring-2019",
+      "title": "Computer Organization and Architecture",
+      "session": "Spring",
+      "year": 2019,
+      "academicYear": "2018-19",
+      "institute": "NIT Srinagar",
+      "instructor": "Dr. Janibul Bashir"
+    },
+    {
+      "id": "theory-of-computation-spring-2019",
+      "title": "Theory of Computation",
+      "session": "Spring",
+      "year": 2019,
+      "academicYear": "2018-19",
+      "institute": "NIT Srinagar",
+      "instructor": "Dr. Janibul Bashir"
+    },
+    {
+      "id": "computer-networks-autumn-2018",
+      "title": "Computer Networks",
+      "session": "Autumn",
+      "year": 2018,
+      "academicYear": "2018-19",
+      "institute": "NIT Srinagar",
+      "instructor": "Dr. Janibul Bashir"
+    }
+  ],
+  "playlists": [
+    {"title":"Introduction to Machine Learning","url":"https://www.youtube.com/watch?v=XaZZtJYphAs&list=PLUbapHgKkROn_dI-SEH61DWivYAUpYefP"},
+    {"title":"Theory of Computation","url":"https://www.youtube.com/watch?v=74-gzQ1IfBk&list=PLUbapHgKkROmeWBKu1Dajo0REOB-MVBlU"},
+    {"title":"Computer Organization and Architecture","url":"https://www.youtube.com/watch?v=4lcKj0xnXkg&list=PLUbapHgKkROnP9It2FQiDfR1DBoSpIshT"},
+    {"title":"Microprocessors","url":"https://www.youtube.com/watch?v=5aMIM-qGLK0&list=PLUbapHgKkROk_CAo6OJEmQuzQKfraDFKM"},
+    {"title":"Computer Programming","url":"https://www.youtube.com/watch?v=LSIrG0QnEJ8&list=PLUbapHgKkROk71NY-Q3lYLHIyKCCg37oM"}
+  ],
+  "videos": [
+    {
+      "title": "How to install CodeBlocks in Windows 10",
+      "url": "https://www.youtube.com/watch?v=1Rg8RseJE4c&list=PLUbapHgKkROl9Qb6ze6YHd7hMo499yinx&index=1"
+    },
+    {
+      "title": "Run gcc compiler using command prompt (terminal)",
+      "url": "https://www.youtube.com/watch?v=xhVDe3a4MtI&list=PLUbapHgKkROl9Qb6ze6YHd7hMo499yinx&index=2"
+    },
+    {
+      "title": "Making student account on Gradescope and submitting assignment solutions as pdf",
+      "url": "https://www.youtube.com/watch?v=fcL0yVbpoWI&list=PLUbapHgKkROl9Qb6ze6YHd7hMo499yinx&index=3"
+    },
+    {"title":"How to make a pendrive bootable in windows 10","url":"https://youtu.be/wfqGf8VvYPs"}
+  ]
+}

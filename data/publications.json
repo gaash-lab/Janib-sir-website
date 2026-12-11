@@ -1,0 +1,410 @@
+{
+  "title": "Publications",
+  "intro": "Peer-reviewed papers, books, preprints and thesis, newest first. Links go to the publisher (DOI) or arXiv. See also <a href=\"https://scholar.google.co.in/citations?user=p_VztE0AAAAJ\" target=\"_blank\" rel=\"noopener\">Google Scholar</a> and <a href=\"https://dblp.org/pid/204/3325.html\" target=\"_blank\" rel=\"noopener\">DBLP</a>.",
+  "sections": [
+    {"id":"conferences","type":"conference","prefix":"C","title":"Conference &amp; Workshop Papers","count":"conference and workshop papers"},
+    {"id":"journals","type":"journal","prefix":"J","title":"Journal Articles","count":"journal articles"},
+    {"id":"books","type":"book","prefix":"B","title":"Books &amp; Book Chapters","count":"books and chapters"},
+    {"id":"preprints","type":"preprint","prefix":"P","title":"Preprints","count":"preprints"},
+    {"id":"thesis","type":"thesis","title":"Thesis","numbered":false}
+  ],
+  "papers": [
+    {
+      "year": 2026,
+      "type": "preprint",
+      "title": "Bolbosh: Script-Aware Flow Matching for Kashmiri Text-to-Speech",
+      "authors": [
+        "Tajamul Ashraf",
+        "Burhaan Rasheed Zargar",
+        "Saeed Abdul Muizz",
+        "Ifrah Mushtaq",
+        "Nazima Mehdi",
+        "Iqra Altaf Gillani",
+        "Aadil Amin Kak",
+        "Janibul Bashir"
+      ],
+      "venue": "arXiv (CoRR)",
+      "links": [{"label":"arXiv","url":"https://arxiv.org/abs/2603.07513"}],
+      "source": "Added from DBLP; not on the previous site. Please check."
+    },
+    {
+      "year": 2026,
+      "type": "journal",
+      "title": "Context Aware Grounded Teacher for Source Free Object Detection",
+      "authors": ["Tajamul Ashraf","Rajes Manna","Partha Sarathi Purkayastha","Tavaheed Tariq","Janibul Bashir"],
+      "venue": "International Journal of Computer Vision, vol. 134, no. 6, article 306",
+      "links": [{"label":"DOI","url":"https://doi.org/10.1007/s11263-026-02905-0"},{"label":"arXiv","url":"https://arxiv.org/abs/2504.15404"}],
+      "source": "Added from DBLP/Crossref; not on the previous site. Please check."
+    },
+    {
+      "year": 2026,
+      "type": "journal",
+      "title": "Forecast to influence: Scalable temporal influence maximization in streaming settings",
+      "authors": ["Aaqib Zahoor","Janibul Bashir","Iqra Altaf Gillani"],
+      "venue": "Engineering Applications of Artificial Intelligence, vol. 181, article 115648",
+      "links": [{"label":"DOI","url":"https://doi.org/10.1016/j.engappai.2026.115648"}],
+      "source": "Added from DBLP/Crossref; not on the previous site. Please check."
+    },
+    {
+      "year": 2026,
+      "type": "preprint",
+      "title": "From Models to Agents: A Closer Look into Agentic AI Systems",
+      "authors": [
+        "Tajamul Ashraf",
+        "Rozain Shakeel",
+        "Tavaheed Tariq",
+        "Partha Sarathi Purkayastha",
+        "Moloud Abdar",
+        "Janibul Bashir",
+        "Fida Mohammad Thoker",
+        "Adams Wai Kin Kong"
+      ],
+      "venue": "Preprints.org",
+      "links": [{"label":"DOI","url":"https://doi.org/10.20944/preprints202610.1284.v1"}],
+      "source": "Added from Crossref; not on the previous site. Please check."
+    },
+    {
+      "year": 2026,
+      "type": "preprint",
+      "title": "From Propagation to Protection: Risk-Aware Diffusion for Harm Minimization in Signed Social Networks",
+      "authors": ["Aaqib Zahoor","Janibul Bashir","Iqra Altaf Gillani"],
+      "venue": "arXiv (CoRR)",
+      "links": [{"label":"arXiv","url":"https://arxiv.org/abs/2608.21040"}],
+      "source": "Added from DBLP; not on the previous site. Please check."
+    },
+    {
+      "year": 2026,
+      "type": "preprint",
+      "title": "GroundedSurg: A Multi-Procedure Benchmark for Language-Conditioned Surgical Tool Segmentation",
+      "authors": ["Tajamul Ashraf","Abrar Ul Riyaz","Wasif Tak","Tavaheed Tariq","Sonia Yadav","Moloud Abdar","Janibul Bashir"],
+      "venue": "arXiv (CoRR)",
+      "links": [{"label":"arXiv","url":"https://arxiv.org/abs/2603.01108"}],
+      "source": "Added from DBLP; not on the previous site. Please check."
+    },
+    {
+      "year": 2026,
+      "type": "journal",
+      "title": "Influence Maximization on Temporal Networks with Persistent and Reactive Behaviors",
+      "authors": ["Aaqib Zahoor","Janibul Bashir","Iqra Altaf Gillani"],
+      "venue": "ACM Transactions on Knowledge Discovery from Data, article 3858616",
+      "links": [{"label":"DOI","url":"https://doi.org/10.1145/3858616"},{"label":"arXiv","url":"https://arxiv.org/abs/2412.20936"}],
+      "source": "Added from DBLP/ORCID/Crossref; not on the previous site. Please check."
+    },
+    {
+      "year": 2026,
+      "type": "preprint",
+      "title": "QTrack: Query-Driven Reasoning for Multi-modal MOT",
+      "authors": ["Tajamul Ashraf","Tavaheed Tariq","Sonia Yadav","Abrar Ul Riyaz","Wasif Tak","Moloud Abdar","Janibul Bashir"],
+      "venue": "arXiv (CoRR)",
+      "links": [{"label":"arXiv","url":"https://arxiv.org/abs/2603.13759"}],
+      "source": "Added from DBLP; not on the previous site. Please check."
+    },
+    {
+      "year": 2026,
+      "type": "preprint",
+      "title": "UnAct: Gradient-Free Unlearning via Targeted Activation Intervention",
+      "authors": ["Saeed Abdul Muizz","Aayat Rafiq","Iqra Altaf Gillani","Janibul Bashir"],
+      "venue": "arXiv (CoRR)",
+      "links": [{"label":"arXiv","url":"https://arxiv.org/abs/2610.04426"}],
+      "source": "Added from DBLP; not on the previous site. Please check."
+    },
+    {
+      "year": 2025,
+      "type": "journal",
+      "title": "A Review of Temporal Networks: Operations and Applications",
+      "authors": ["Aaqib Zahoor","Iqra Altaf Gillani","Janibul Bashir"],
+      "venue": "The Review of Socionetwork Strategies, vol. 19, no. 2, pp. 183–236",
+      "links": [{"label":"DOI","url":"https://doi.org/10.1007/s12626-025-00187-5"}]
+    },
+    {
+      "year": 2025,
+      "type": "conference",
+      "title": "MedMask: A Self-supervised Vision Foundation Model for Breast Cancer Detection Using Mammograms",
+      "authors": ["Tajamul Ashraf","Suhaib Salmani","Mohsen Peerzada","Ufaq Khan","Yutong Xie","Janibul Bashir"],
+      "venue": "Artificial Intelligence and Imaging for Diagnostic and Treatment Challenges in Breast Care, pp. 340–350",
+      "links": [{"label":"DOI","url":"https://doi.org/10.1007/978-3-032-05559-0_34"}],
+      "badge": "Workshop"
+    },
+    {
+      "year": 2025,
+      "type": "journal",
+      "title": "A Comprehensive End-to-End Security Framework for Optical On-Chip Networks",
+      "authors": ["Uzmat Ul Nisa","Janibul Bashir"],
+      "venue": "Journal of Systems Architecture, vol. 167, article 103518",
+      "links": [{"label":"DOI","url":"https://doi.org/10.1016/j.sysarc.2025.103518"}]
+    },
+    {
+      "year": 2025,
+      "type": "conference",
+      "title": "TITAN: Query-Token based Domain Adaptive Adversarial Learning",
+      "authors": ["Tajamul Ashraf","Janibul Bashir"],
+      "venue": "2025 IEEE/CVF International Conference on Computer Vision (ICCV), pp. 250–262",
+      "links": [{"label":"DOI","url":"https://doi.org/10.1109/iccv51701.2025.00031"},{"label":"arXiv","url":"https://arxiv.org/abs/2506.21484"}]
+    },
+    {
+      "year": 2025,
+      "type": "preprint",
+      "title": "Diffusion Models for Influence Maximization on Temporal Networks: A Guide to Make the Best Choice",
+      "authors": ["Aaqib Zahoor","Iqra Altaf Gillani","Janibul Bashir"],
+      "venue": "arXiv (CoRR)",
+      "links": [{"label":"arXiv","url":"https://arxiv.org/abs/2507.22589"}],
+      "source": "Added from DBLP; not on the previous site. Please check."
+    },
+    {
+      "year": 2024,
+      "type": "journal",
+      "title": "An efficient machine learning based CPU scheduler for heterogeneous multicore processors",
+      "authors": ["Sugariya Firdous Allaqband","Mir Nazish","Saltanat Firdous Allaqband","Janibul Bashir","M. Tariq Banday"],
+      "venue": "International Journal of Information Technology, vol. 17, no. 4, pp. 2493–2501",
+      "links": [{"label":"DOI","url":"https://doi.org/10.1007/s41870-024-01936-5"}]
+    },
+    {
+      "year": 2024,
+      "type": "journal",
+      "title": "OpSAVE: Eviction based scheme for efficient optical network-on-chip",
+      "authors": ["Uzmat Ul Nisa","Janibul Bashir"],
+      "venue": "Microprocessors and Microsystems, vol. 108, article 105061",
+      "links": [{"label":"DOI","url":"https://doi.org/10.1016/j.micpro.2024.105061"}]
+    },
+    {
+      "year": 2024,
+      "type": "journal",
+      "title": "Towards Efficient On-chip Communication: A Survey on Silicon Nanophotonics and Optical Network-on-Chip",
+      "authors": ["Uzmat Ul Nisa","Janibul Bashir"],
+      "venue": "Journal of Systems Architecture, vol. 152, article 103171",
+      "links": [{"label":"DOI","url":"https://doi.org/10.1016/j.sysarc.2024.103171"}]
+    },
+    {
+      "year": 2024,
+      "type": "book",
+      "title": "A Biologist's Guide to Artificial Intelligence",
+      "authors": ["Ambreen Hamdani","Nazir A. Ganai","Henna Hamdani","Janibul Bashir"],
+      "venue": "Academic Press",
+      "links": [],
+      "badge": "Book"
+    },
+    {
+      "year": 2024,
+      "type": "conference",
+      "title": "TBCELF: Temporal Budget-Aware Influence Maximization",
+      "authors": ["Aaqib Zahoor","Iqra Altaf Gillani","Janibul Bashir"],
+      "venue": "Proceedings of the 7th Joint International Conference on Data Science &amp; Management of Data (11th ACM IKDD CODS and 29th COMAD), pp. 580–581",
+      "links": [{"label":"DOI","url":"https://doi.org/10.1145/3632410.3632485"}]
+    },
+    {
+      "year": 2024,
+      "type": "conference",
+      "title": "Enhancing Climate Change Understanding: A Novel Deep Learning Framework with the Climate Change Parameter Model(CCPM)",
+      "authors": ["Tajamul Ashraf","Janibul Bashir"],
+      "venue": "2024 International Conference on Modeling, Simulation &amp; Intelligent Computing (MoSICom), pp. 81–86",
+      "links": [{"label":"DOI","url":"https://doi.org/10.1109/mosicom63082.2024.10880901"}],
+      "source": "Added from Crossref; not on the previous site. Please check."
+    },
+    {
+      "year": 2024,
+      "type": "preprint",
+      "title": "FATE: Focal-modulated Attention Encoder for Temperature Prediction",
+      "authors": ["Tajamul Ashraf","Janibul Bashir"],
+      "venue": "arXiv (CoRR)",
+      "links": [{"label":"arXiv","url":"https://arxiv.org/abs/2408.11336"}],
+      "source": "Added from DBLP; not on the previous site. Please check."
+    },
+    {
+      "year": 2023,
+      "type": "journal",
+      "title": "An Analysis of Various Design Pathways Towards Multi-Terabit Photonic On-Interposer Interconnects",
+      "authors": ["Venkata Sai Praneeth Karempudi","Janibul Bashir","Ishan G Thakkar"],
+      "venue": "ACM Journal on Emerging Technologies in Computing Systems, vol. 20, no. 2, pp. 6:1–6:34",
+      "links": [{"label":"DOI","url":"https://doi.org/10.1145/3635031"},{"label":"arXiv","url":"https://arxiv.org/abs/2306.07241"}]
+    },
+    {
+      "year": 2023,
+      "type": "conference",
+      "title": "Enhancing Microarchitecture Performance through Synergistic Dynamic Branch Prediction and Cache Prefetching",
+      "authors": ["Janibul Bashir","Uzmat Ul Nisa","Kalimullah Lone"],
+      "venue": "2023 International Conference on Modeling, Simulation &amp; Intelligent Computing (MoSICom), pp. 291–295",
+      "links": [{"label":"DOI","url":"https://doi.org/10.1109/mosicom59118.2023.10458850"}]
+    },
+    {
+      "year": 2023,
+      "type": "conference",
+      "title": "Climate Change Parameter Dataset (CCPD): A Benchmark Dataset for Climate Change parameters in Jammu and Kashmir",
+      "authors": ["Tajamul Ashraf","Janibul Bashir"],
+      "venue": "Data Science and Applications, pp. 1–13",
+      "links": [{"label":"DOI","url":"https://doi.org/10.1007/978-981-99-7862-5_1"}]
+    },
+    {
+      "year": 2022,
+      "type": "conference",
+      "title": "An Integral Computer Vision System for Apple Detection, Classification, and Semantic Segmentation",
+      "authors": ["Tajamul Ashraf","Naiyer Abbas","Mohammad Haseeb","Nadeem Yousuf","Janibul Bashir"],
+      "venue": "Fifteenth International Conference on Machine Vision (ICMV 2022)",
+      "links": [{"label":"DOI","url":"https://doi.org/10.1117/12.2680881"}]
+    },
+    {
+      "year": 2021,
+      "type": "journal",
+      "title": "Dynamic MTU: A smaller path MTU size technique to reduce packet drops in IPv6",
+      "authors": ["I. Hussaina","Janibul Bashir"],
+      "venue": "Journal of King Saud University - Computer and Information Sciences, vol. 34, no. 9, pp. 7070–7088",
+      "links": [{"label":"DOI","url":"https://doi.org/10.1016/j.jksuci.2021.06.011"}],
+      "abstract": "With an increase in the number of internet users and the need to secure internet traffic, the IPv4 protocol has been replaced by a more secure protocol, namely IPv6. The IPv6 protocol does not allow intermediate routers to fragment the on-going packets. Moreover, due to IP tunneling, some extra headers are added to the IPv6 packet, exceeding the packet size, resulting in increased packet drops due to lower path mtu. One probable solution is to use Path MTU Discovery (PMTUD) to know the path mtu using ICMP packets. Due to dependency on ICMP error messages, this method faces security and failure issues. In this paper, we propose a Dynamic MTU (DMTU) scheme, which tries to handle the packet drops in IPv6 network, by dynamically adjusting the MTU of each link depending upon the incoming packet size, thereby reducing the number of packet drops by a significant amount. Unlike PMTUD, the algorithm works on intermediate node level which is further optimised by assigning specific phases for validation and then, for processing. The method has ability to work in standalone and in parallel with PMTUD. Using mathematical and graphical analysis, our scheme proves to be much more efficient than the state-of-the-art PMTUD scheme."
+    },
+    {
+      "year": 2021,
+      "type": "journal",
+      "title": "FreqCounter: Efficient cacheability of encryption and integrity tree counters in secure processors",
+      "authors": ["O. Shafi","Janibul Bashir"],
+      "venue": "Journal of Systems Architecture, vol. 119, article 102252",
+      "links": [{"label":"DOI","url":"https://doi.org/10.1016/j.sysarc.2021.102252"}],
+      "abstract": "The data in the off-chip main memory can be potentially extracted or tampered by an adversary having physical access to the device and thus it becomes inevitable to secure the data present in the off-chip memory. The modern designs consider storing the counters on-chip to prevent replay attacks. However, these designs have significant overheads in terms of the on-chip storage used to store counters, and the additional execution time. In this paper, we propose a new mechanism FreqCounter that trims the on-chip storage by storing the counters blockwise in a tag array on-chip cache rather than in a page-wise manner as is conventionally done. The counters for only those blocks are maintained that are expected to miss frequently in the last level cache (LLC). We show that the FreqCounter reduces the space overheads compared to prior schemes by 53.02% keeping performance almost similar if not better. We further show that our design reduces the Energy-Delay Product(ED^2) by 14.5% on an average compared to the recent competing scheme Morphable Counters without any compromise in the security."
+    },
+    {
+      "year": 2021,
+      "type": "book",
+      "title": "Inventive Investment Using Bigdata: Tools, Applicability and Challenges Associated",
+      "authors": ["Janibul Bashir","Tahir Ahmad Wani"],
+      "venue": "Computational Management, pp. 599–627",
+      "links": [{"label":"DOI","url":"https://doi.org/10.1007/978-3-030-72929-5_29"}],
+      "badge": "Book chapter",
+      "abstract": "Traditional investment models have reached to a saturation level that it is easily recognizable to determine and demonstrate their inadequacy against the current huge data-based investment models. Big Data is taking all management spheres by storm be it marketing, financing or investment. Today colossal and developing volumes of data are being generated and analyzed upon to arrive at meaningful solutions. Big Data analytics joined with the business models can make wonders in the company gains. The Big data analytics will permit organizations to test hypotheses continuously and see the probable outcomes of each hypothesis before bringing the same to the market. This reduces the risks of loss and accelerates the benefits of the organizations tremendously. Insights from large information investigation have the likelihood to empower business process significantly. One important advantage of Big Data analytics is to extract the patterns from the data, and client inclinations and accordingly assist organizations with making effective decisions in business, administrations, and other relevant items. The utilizing of Big Data and machine learning algorithms to dissect the Big information for any association, can take care of issues in different verticals and estimate the business future with more noteworthy speed and unwavering quality. Information investigation has been in the Business Intelligence space for a serious long time giving 'Point answers' for explicit issues in any business. The focus of this chapter is to understand these algorithms and their efficacy in the different business scenarios."
+    },
+    {
+      "year": 2020,
+      "type": "conference",
+      "title": "SecSched: Flexible Scheduling in Secure Processors",
+      "authors": ["Omais Shafi","Janibul Bashir"],
+      "venue": "Proceedings of the ACM International Conference on Parallel Architectures and Compilation Techniques, pp. 229–240",
+      "links": [{"label":"DOI","url":"https://doi.org/10.1145/3410463.3414631"}],
+      "abstract": "Trusted execution environments (TEEs) are an integral part of modern processors because security has become a very important concern. However, many such environments are bedeviled by the high cost of context switches, particularly when there is a switch from secure mode to non-secure mode owing primarily to cache pollution and TLB-flushing overheads. State-of-the-art implementations create a secure shared memory channel between a thread running in secure mode and a thread running in non-secure mode, which invokes system calls on its behalf. We argue that this is inefficient, and it is possible to reduce the overheads significantly by efficiently storing the context of secure threads and intelligent scheduling. In this paper, we propose a new scheduling algorithm SecSched that uses Cuckoo filters to capture the context of a thread. We schedule threads with similar contexts on the same core to leverage the effects of the locality. Our algorithm requires minimal hardware enhancements that are limited to maintaining a Cuckoo filter per core and a thread with the addition of few performance counters per thread to keep track of the miss counts. We show that with these minimal changes we can increase the performance of a suite of OS-intensive workloads by 27.6% with a minimal area overhead (around 0.04%)."
+    },
+    {
+      "year": 2020,
+      "type": "conference",
+      "title": "SecONet: A Security Framework for a Photonic Network-on-Chip",
+      "authors": ["Janibul Bashir","Chandran Goodchild","Smruti Ranjan Sarangi"],
+      "venue": "2020 14th IEEE/ACM International Symposium on Networks-on-Chip (NOCS), pp. 1–8",
+      "links": [{"label":"DOI","url":"https://doi.org/10.1109/nocs50636.2020.9241713"}],
+      "award": "Best Paper Nomination",
+      "abstract": "Photonic networks are already commercially available at the board-level, and many fabrication facilities can fabricate optical networks and integrate them with traditional silicon-based SoCs. Almost all the research in on-chip photonics has been in the areas of performance enhancement and static power reduction. However, before the large-scale adoption of such technologies, it is necessary to solve security problems. As opposed to electrical NoCs, optical NoCs are shared to a much larger extent, and are significantly more sensitive to the latencies of cryptographic operations. Hence, it is necessary to design a novel protocol for securing such networks. We propose a novel, secure, and efficient optical network in this paper (SecONet) that is immune to eavesdropping, spoofing, replay, and message-removal attacks. Using a combination of speculative execution and pre-computation, we reduce the performance overhead of 39.53% with a conventional implementation to 14.2% for a suite of Splash2 and Parsec benchmarks. The additional area overhead of our proposed hardware is modest: 1.6%."
+    },
+    {
+      "year": 2020,
+      "type": "journal",
+      "title": "GPUOPT: Power-efficient Photonic Network-on-Chip for a Scalable GPU",
+      "authors": ["Janibul Bashir","Smruti R. Sarangi"],
+      "venue": "ACM Journal on Emerging Technologies in Computing Systems, vol. 17, no. 1, pp. 8:1–8:26",
+      "links": [{"label":"DOI","url":"https://doi.org/10.1145/3416850"}],
+      "abstract": "On-chip photonics is a disruptive technology, and such NoCs are superior to traditional electrical NoCs in terms of latency, power, and bandwidth. Hence, researchers have proposed a wide variety of optical networks for multicore processors. The high bandwidth and low latency features of photonic NoCs have led to the overall improvement in the system performance. However, there are very few proposals that discuss the usage of optical interconnects in Graphics Processor Units (GPUs). GPUs can also substantially gain from such novel technologies, because they need to provide significant computational throughput without further stressing their power budgets. The main shortcoming of optical networks is their high static power usage, because the lasers are turned on all the time by default, even when there is no traffic inside the chip, and thus sophisticated laser modulation schemes are required. Such modulation schemes base their decisions on an accurate prediction of network traffic in the future. In this article, we propose an energy-efficient and scalable optical interconnect for modern GPUs called GPUOPT that smartly creates an overlay network by dividing the symmetric multiprocessors (SMs) into clusters. It furthermore has separate sub-networks for coherence and non-coherence traffic. To further increase the throughput, we connect the off-chip memory with optical links as well. Subsequently, we show that traditional laser modulation schemes (for reducing static power consumption) that were designed for multicore processors are not that effective for GPUs. Hence, there was a need to create a bespoke scheme for predicting the laser power usage in GPUs. Using this set of techniques, we were able to improve the performance of a modern GPU by 45% as compared to a state-of-the-art electrical NoC. Moreover, as compared to competing optical NoCs for GPUs, our scheme reduces the laser power consumption by 67%, resulting in a net 65% reduction in ED2 for a suite of Rodinia benchmarks."
+    },
+    {
+      "year": 2020,
+      "type": "preprint",
+      "title": "Measuring time delay in path MTU discovery in transmitting a packet in IPv4 and IPv6 network",
+      "authors": ["Ishfaq Hussain","Janibul Bashir"],
+      "venue": "arXiv (CoRR)",
+      "links": [{"label":"arXiv","url":"https://arxiv.org/abs/2011.06935"}],
+      "source": "Added from DBLP; not on the previous site. Please check."
+    },
+    {
+      "year": 2019,
+      "type": "conference",
+      "title": "Power efficient photonic network-on-chip for a scalable GPU",
+      "authors": ["Janibul Bashir","Khushal Sethi","Smruti R. Sarangi"],
+      "venue": "Proceedings of the 13th IEEE/ACM International Symposium on Networks-on-Chip, pp. 18:1–18:2",
+      "links": [{"label":"DOI","url":"https://doi.org/10.1145/3313231.3352370"}],
+      "abstract": "In this paper, we propose an energy efficient and scalable optical interconnect for GPUs. We intelligently divide the components in a GPU into different types of clusters and enable these clusters to communicate optically with each other. In order to reduce the network delay, we use separate networks for coherence and non-coherence traffic. Moreover, to reduce the static power consumption in optical interconnects, we modulate the off-chip light source by proposing a novel GPU specific prediction scheme for on-chip network traffic. Using our design, we were able to increase the performance by 17% and achieve a 65% reduction in ED2 as compared to a state-of-the-art optical topology."
+    },
+    {
+      "year": 2019,
+      "type": "journal",
+      "title": "Predict, Share, and Recycle Your Way to Low-power Nanophotonic Networks",
+      "authors": ["Janibul Bashir","Smruti Ranjan Sarangi"],
+      "venue": "ACM Journal on Emerging Technologies in Computing Systems, vol. 16, no. 1, pp. 4:1–4:26",
+      "links": [{"label":"DOI","url":"https://doi.org/10.1145/3356585"}],
+      "abstract": "High static power consumption is widely regarded as one of the largest bottlenecks in creating scalable optical NoCs. The standard techniques to reduce static power are based on sharing optical channels and modulating the laser. We show in this article that state-of-the-art techniques in these areas are suboptimal, and there is a significant room for further improvement. We propose two novel techniques—a neural network-based method for laser modulation by predicting optical traffic and a distributed and altruistic algorithm for channel sharing—that are significantly closer to a theoretically ideal scheme. In spite of this, a lot of laser power still gets wasted. We propose to reuse this energy to heat micro-ring resonators (achieve thermal tuning) by efficiently recirculating it. These three methods help us significantly reduce the energy requirements. Our design consumes 4.7x lower laser power as compared to other state-of-the-art proposals. In addition, it results in a 31% improvement in performance and 39% reduction in ED2 for a suite of Splash2 and Parsec benchmarks."
+    },
+    {
+      "year": 2019,
+      "type": "journal",
+      "title": "SpliESR: Tunable power splitter based on an electro-optic slotted ring resonator",
+      "authors": ["Rajib R. Ghosh","Janibul Bashir","Smruti R. Sarangi","Anuj Dhawan"],
+      "venue": "Optics Communications, vol. 442, pp. 117–122",
+      "links": [{"label":"DOI","url":"https://doi.org/10.1016/j.optcom.2019.02.070"}],
+      "abstract": "In this paper, we present a novel optical power splitter having an arbitrary split-ratio that can be tuned over a wide range by employing relatively low voltage levels. It is based on a slotted ring resonator. A 120 nm electro-optic polymer-filled slot is created throughout the circumference of the ring. The hybrid ring resonator is made to work between the full and off resonance states, allowing it to work as a power splitter. This is done by changing the refractive index of the electro-optic polymer inside the slot by the application of an external electric field. The splitter combines the electro-optic functionality of the polymer with the high index contrast of the silicon, resulting in a low tuning voltage power splitter. Over a small voltage range of 0-1 V, it is possible to change the split-ratio of this splitter from 0.031-16.738, making it 10 times better than other competing designs. In addition, it takes less than 500 ps to reconfigure the splitter."
+    },
+    {
+      "year": 2019,
+      "type": "conference",
+      "title": "Slotted electro-optic ring resonator as a tunable optical power splitter",
+      "authors": ["Rajib R. Ghosh","Janibul Bashir","Smruti R. Sarangi","Abhijit Das","Anuj Dhawan"],
+      "venue": "Silicon Photonics XIV, vol. 10923",
+      "links": [{"label":"DOI","url":"https://doi.org/10.1117/12.2511024"}],
+      "abstract": "In this letter, we present a novel optical power splitter having an arbitrary split-ratio that can be tuned over a wide range by employing relatively low voltage levels. It is based on a slotted ring resonator. A 120 nm electro-optic polymer-filled slot is created throughout the circumference of the ring. The hybrid ring resonator is made to work between the full and off resonance states, allowing it to work as a power splitter. This is done by changing the refractive index of the electrooptic polymer inside the slot by the application of an external voltage."
+    },
+    {
+      "year": 2019,
+      "type": "journal",
+      "title": "A survey of on-chip optical interconnects",
+      "authors": ["Janibul Bashir","Eldhose Peter","Smruti R. Sarangi"],
+      "venue": "ACM Computing Surveys, vol. 51, no. 6, pp. 115:1–115:34",
+      "links": [{"label":"DOI","url":"https://doi.org/10.1145/3267934"}],
+      "abstract": "Numerous challenges present themselves when scaling traditional on-chip electrical networks to large manycore processors. Some of these challenges include high latency, limitations on bandwidth, and power consumption. Researchers have therefore been looking for alternatives. As a result, on-chip nanophotonics has emerged as a strong substitute for traditional electrical NoCs. As of 2017, on-chip optical networks have moved out of textbooks and found commercial applicability in short-haul networks such as links between servers on the same rack or between two components on the motherboard. It is widely acknowledged that in the near future, optical technologies will move beyond research prototypes and find their way into the chip. Optical networks already feature in the roadmaps of major processor manufacturers and most on-chip optical devices are beginning to show signs of maturity. This article is designed to provide a survey of on-chip optical technologies covering the basic physics underlying the operation of optical technologies, optical devices, popular architectures, power reduction techniques, and applications. The aim of this survey article is to start from the fundamental concepts and move on to the latest in the field of on-chip optical interconnects."
+    },
+    {
+      "year": 2019,
+      "type": "journal",
+      "title": "BigBus: A scalable optical interconnect",
+      "authors": ["Janibul Bashir","Eldhose Peter","Smruti R. Sarangi"],
+      "venue": "ACM Journal on Emerging Technologies in Computing Systems, vol. 15, no. 1, pp. 8:1–8:24",
+      "links": [{"label":"DOI","url":"https://doi.org/10.1145/3289391"}],
+      "abstract": "This article presents BigBus, a novel design of an on-chip photonic network for a 1,024-node system. For such a large on-chip network, performance and power reduction are two mutually conflicting goals. This article uses a combination of strategies to reduce static power consumption while simultaneously improving performance and the energy-delay2 (ED2) product. The crux of the article is to segment the entire system into smaller clusters of nodes and adopt a hybrid strategy for each segment that includes conventional laser modulation, as well as a novel technique for sharing power across nodes dynamically. We represent energy internally as tokens, where one token will allow a node to send a message to any other node in its cluster. We allow optical stations to arbitrate for tokens at a global level, and then we predict the number of token equivalents of power that the off-chip laser needs to generate. Using these techniques, BigBus outperforms other competing proposals. We demonstrate a speedup of 14-34% over state of the art proposals and a 20-61% reduction in ED2."
+    },
+    {
+      "year": 2019,
+      "type": "preprint",
+      "title": "Dynamic MTU for Reducing the Packet Drop in IPv6 Protocol",
+      "authors": ["Ishfaq Hussain","Janibul Bashir"],
+      "venue": "arXiv (CoRR)",
+      "links": [{"label":"arXiv","url":"https://arxiv.org/abs/1911.11468"}],
+      "source": "Added from DBLP/ORCID; not on the previous site. Please check."
+    },
+    {
+      "year": 2017,
+      "type": "conference",
+      "title": "NUPLet: A Photonic Based Multi-Chip NUCA Architecture",
+      "authors": ["Janibul Bashir","Smruti R. Sarangi"],
+      "venue": "2017 IEEE International Conference on Computer Design (ICCD), pp. 617–624",
+      "links": [{"label":"DOI","url":"https://doi.org/10.1109/iccd.2017.109"}],
+      "abstract": "Area, manufacturing yield and lack of scalable interconnects restrict single chip designs to a small number of cores (16-32). However, multi-chip designs with the help of silicon photonics can overcome area and yield constraints and make it possible to design a virtual chip, which can scale to a large number of cores. Sadly, the scalability of such designs is limited by the high percentage of inter-chip messages and relatively lower hit rate in remote cache banks. In this paper, we propose NUPLet, a multi-chip architecture that tries to remove these limitations by separating the intra and inter chip networks. It proposes to use a non-uniform cache architecture (NUCA) scheme on top of a virtual chip in order to decrease inter chip communication and increase the hit rate in the last level cache. In addition, we propose a prediction mechanism for predicting the number of inter chip messages in the network. This is used to modulate the laser accordingly, and reduce static power consumption. We simulated a four chip based NUPLet design with each chip containing 32 cores. For a suite of Splash2 and Parsec benchmarks, NUPLet increased the last level cache hit rate by 70% as compared to other state of the art proposals. Furthermore, NUPLet improved performance by 28%, reduced power consumption by 39%, and reduced ED2 by 41%."
+    },
+    {
+      "year": 2017,
+      "type": "conference",
+      "title": "POSTER: BigBus: A scalable optical interconnect",
+      "authors": ["Eldhose Peter","Janibul Bashir","Smruti R. Sarangi"],
+      "venue": "2017 26th International Conference on Parallel Architectures and Compilation Techniques (PACT), pp. 162–163",
+      "links": [{"label":"DOI","url":"https://doi.org/10.1109/pact.2017.18"}],
+      "badge": "Poster",
+      "abstract": "This paper presents BigBus, a novel on-chip photonic network for a 1024 node system. The crux of the idea is to segment the entire system into smaller clusters of nodes, and adopt a hybrid strategy for each segment that includes conventional laser modulation, as well as a novel technique for sharing power across nodes dynamically. We represent energy internally as tokens, where one token will allow a node to send a message to any other node in its cluster. We allow optical stations to arbitrate for tokens and at a global level, we predict the number of token equivalents of power that the off-chip laser needs to generate."
+    },
+    {
+      "year": 2017,
+      "type": "journal",
+      "title": "Optical overlay NUCA: A high-speed substrate for shared L2 caches",
+      "authors": ["Eldhose Peter","Anuj Arora","Janibul Bashir","Akriti Bagaria","Smruti R. Sarangi"],
+      "venue": "ACM Journal on Emerging Technologies in Computing Systems, vol. 13, no. 4, pp. 53:1–53:25",
+      "links": [{"label":"DOI","url":"https://doi.org/10.1145/3064833"}],
+      "abstract": "In this article, we propose using optical networks-on-chip (NoCs) to design cache access protocols for large shared L2 caches. We observe that the problem is unique because optical networks have very low latency, and in principle all of the cache banks are very close to each other. A naive approach is to broadcast a request to a set of banks that might possibly contain the copy of a block. However, this approach is wasteful in terms of energy and bandwidth. Hence, we propose a set of novel schemes that create a set of virtual networks (overlays) of cache banks over a physical optical NoC. We search for a block inside each overlay using a combination of multicast and unicast messages. We first propose two simple protocols: TSI and Broadcast. The former uses unicast messages, and the latter uses multicast messages. We subsequently propose an improved scheme, OP_BCAST, that combines the best of TSI and Broadcast, and mainly uses restricted multicast messages. Then we propose a set of novel hardware structures for creating and managing overlays, for efficiently locating blocks in the overlay, and for implementing dynamically changing overlays with OP_BCAST. The performance of the TSI scheme is within 2% to 3% of a broadcast scheme, and it is faster than traditional schemes with electrical networks by 26%. Compared to the broadcast scheme, it reduces the number of accesses, and consequently the dynamic energy of the caches by 6% to 8%. OP_BCAST is 34% faster than the best solutions with copper-based NoCs; moreover, it reduces the dynamic energy for cache access by 33% compared to the TSI scheme."
+    },
+    {
+      "year": 2020,
+      "type": "thesis",
+      "title": "[Ph.D. thesis title]",
+      "authors": ["Janibul Bashir"],
+      "venue": "Ph.D. thesis, Department of Computer Science and Engineering, Indian Institute of Technology Delhi. Advisor: Prof. Smruti R. Sarangi",
+      "links": [],
+      "placeholder": true
+    }
+  ]
+}

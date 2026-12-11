@@ -1,0 +1,40 @@
+{
+  "title": "Talks",
+  "intro": "Invited talks, recorded lectures and conference presentations.",
+  "_placeholder": "Entries with \"placeholder\": true are shown greyed out. Replace the text and delete that line once real details are available. 'date' is YYYY-MM.",
+  "sections": [
+    {"id":"recorded","title":"Recorded Talks &amp; Lectures"},
+    {"id":"invited","title":"Invited Talks"},
+    {"id":"conference","title":"Conference Talks &amp; Slides"}
+  ],
+  "talks": [
+    {
+      "section": "recorded",
+      "title": "[Talk title]",
+      "venue": "[Host / event]",
+      "date": "20XX-01",
+      "place": "",
+      "links": [{"label":"video","url":""}],
+      "placeholder": true
+    },
+    {
+      "section": "invited",
+      "title": "[Talk title]",
+      "venue": "[Institute / event]",
+      "date": "20XX-01",
+      "place": "[City]",
+      "links": [{"label":"slides","url":""}],
+      "placeholder": true
+    },
+    {"section":"invited","title":"[Talk title]","venue":"[Institute / event]","date":"20XX-01","place":"[City]","links":[],"placeholder":true},
+    {
+      "section": "conference",
+      "title": "[Paper title]",
+      "venue": "[Conference]",
+      "date": "20XX-01",
+      "place": "[City]",
+      "links": [{"label":"slides","url":""}],
+      "placeholder": true
+    }
+  ]
+}

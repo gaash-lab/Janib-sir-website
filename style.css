@@ -1,0 +1,159 @@
+/* Layout: one narrow reading column, in the tradition of faculty homepages. No cards, no ornaments. */
+:root{
+  --bg:#ffffff;
+  --ink:#1b1d21;
+  --muted:#62666e;
+  --rule:#e4e5e8;
+  --link:#1f4e8c;
+  --serif:"Source Serif 4", Georgia, "Times New Roman", serif;
+  --sans:"Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme:light;
+}
+html{background:#ffffff}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+.page{max-width:1040px;margin:0 auto;padding-block:56px 40px;padding-left:max(20px, env(safe-area-inset-left,0px));padding-right:max(20px, env(safe-area-inset-right,0px))}
+a{color:var(--link);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+img{max-width:100%}
+
+/* Intro */
+.intro{display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:36px;align-items:start}
+h1{font:600 34px/1.15 var(--serif);margin:0 0 10px;letter-spacing:-.005em}
+.position{margin:0;color:var(--ink)}
+.position span{display:block;color:var(--muted)}
+.links{margin:16px 0 0;font-size:16px}
+.links a{white-space:nowrap}
+.links .sep{color:var(--rule);margin:0 6px}
+.photo{width:190px;aspect-ratio:4/5;max-width:100%;background:var(--rule);display:grid;place-items:center;color:var(--muted);font:400 40px var(--serif)}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:560px){
+  .intro{grid-template-columns:minmax(0,1fr);gap:20px}
+  .photo{order:-1;width:120px;font-size:30px}
+}
+
+nav{margin:32px 0 0;padding:10px 0;border-block:1px solid var(--rule);font-size:15px;display:flex;flex-wrap:wrap;gap:4px 20px}
+nav a{color:var(--muted)}
+nav a:hover{color:var(--ink)}
+
+section{margin-top:44px}
+h2{font:600 21px/1.3 var(--serif);margin:0 0 14px}
+p{margin:0 0 14px;max-width:88ch}
+.muted{color:var(--muted)}
+
+/* Lists */
+ul.plain{list-style:none;margin:0;padding:0}
+ul.plain li{margin:0 0 10px}
+.dated li{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px}
+.dated time{color:var(--muted);font-variant-numeric:tabular-nums}
+@media (max-width:480px){.dated li{grid-template-columns:1fr;gap:0}}
+
+.year{font:600 15px var(--sans);color:var(--muted);margin:22px 0 8px;font-variant-numeric:tabular-nums}
+.pubs li{margin:0 0 14px}
+.pubs .t{font-family:var(--serif);font-size:17.5px}
+.pubs .a{display:block;color:var(--muted);font-size:15.5px}
+.pubs .a b{color:var(--ink);font-weight:600}
+.pubs .v{display:block;font-size:15.5px;font-style:italic}
+
+.pubs .l{display:block;font-size:15px}
+.pubs .l a{margin-right:10px}
+
+/* Generic list rows (projects, courses, students): title, then muted meta lines */
+.items li{margin:0 0 14px}
+.items .t{font-family:var(--serif);font-size:17.5px}
+.items .m{display:block;color:var(--muted);font-size:15.5px}
+.more a{margin-right:20px;white-space:nowrap}
+
+/* Subpages: name bar, page heading and jump links */
+.topbar{padding-bottom:6px}
+.brand{font:600 20px/1.3 var(--serif);color:var(--ink)}
+.topbar + nav{margin-top:10px}
+.page-head{margin-top:36px}
+.eyebrow{margin:0 0 6px;font-size:13.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.page-head .sub{color:var(--muted)}
+.jump{display:flex;flex-wrap:wrap;gap:8px 10px;margin:4px 0 0}
+.chip{border:1px solid var(--rule);padding:3px 12px;font-size:15px;border-radius:999px}
+.chip:hover{border-color:var(--link);text-decoration:none}
+
+/* Course schedule tables */
+.table-wrap{overflow-x:auto}
+table.lectures{width:100%;border-collapse:collapse;font-size:15.5px}
+.lectures th{text-align:left;font-weight:600;color:var(--muted);font-size:14px;border-bottom:1px solid var(--rule);padding:6px 12px 6px 0}
+.lectures td{border-bottom:1px solid var(--rule);padding:8px 12px 8px 0;vertical-align:top}
+.lectures td.no{font-variant-numeric:tabular-nums;color:var(--muted);width:3em}
+.lectures td a{margin-right:8px}
+
+.error{margin-top:40px;color:#9a2a2a}
+
+footer{margin-top:56px;padding-top:14px;border-top:1px solid var(--rule);font-size:14px;color:var(--muted)}
+nav a.active{color:var(--ink);font-weight:600}
+
+/* ---- Additions for the MIT-style structure (existing tokens only) ---- */
+/* Home: eyebrow above the name, contact row, numbered section headings, lede */
+.intro .eyebrow{margin-bottom:8px}
+.contact-row{margin:14px 0 0;font-size:16px}
+.contact-row .sep,.links .sep{color:var(--rule);margin:0 8px}
+h2 .num{font:600 13px/1 var(--sans);letter-spacing:.08em;color:var(--muted);margin-right:12px;vertical-align:3px;font-variant-numeric:tabular-nums}
+h3{font:600 17px/1.35 var(--serif);margin:24px 0 10px}
+.lede{font-size:18.5px;line-height:1.55}
+ul.areas li{margin:0 0 8px}
+.timeline li{grid-template-columns:200px minmax(0,1fr)}
+.timeline .when{color:var(--muted);font-variant-numeric:tabular-nums}
+.service li{margin:0 0 6px}
+@media (max-width:560px){.timeline li{grid-template-columns:1fr;gap:0}}
+
+/* Publications: per-section reverse numbering in a left gutter, badges, abstracts */
+h3.year{font:600 15px var(--sans);color:var(--muted);margin:22px 0 8px}
+.pubs.numbered li{position:relative;padding-left:3.6em}
+.pubs .num{position:absolute;left:0;top:.2em;color:var(--muted);font-size:14.5px;font-variant-numeric:tabular-nums}
+.badge{display:inline-block;margin-left:8px;padding:0 8px;border:1px solid var(--rule);border-radius:999px;font:600 11.5px/1.7 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);vertical-align:2px;white-space:nowrap}
+.badge.award{color:var(--link);border-color:var(--link)}
+details.abs{display:inline}
+details.abs summary{display:inline;cursor:pointer;color:var(--link);list-style:none}
+details.abs summary::-webkit-details-marker{display:none}
+details.abs summary:hover{text-decoration:underline;text-underline-offset:3px}
+details.abs[open]{display:block}
+details.abs p{margin:6px 0 4px;font-size:15.5px;color:var(--muted);max-width:none}
+
+/* Placeholders: text in [brackets] and entries marked "placeholder" */
+.placeholder{color:var(--muted);font-style:italic}
+li.ph .t,li.ph .a,li.ph .v{color:var(--muted)}
+
+/* Students: year column, ordinal, name, thesis title, meta */
+.roster li{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;margin:0 0 14px}
+.roster .when{color:var(--muted);font-variant-numeric:tabular-nums;padding-top:2px}
+.roster .t{font-family:var(--serif);font-size:17.5px}
+.roster .m{display:block;color:var(--muted);font-size:15.5px}
+.roster .ord{color:var(--muted);font-variant-numeric:tabular-nums}
+.year-head{margin:48px 0 0;padding-bottom:6px;border-bottom:1px solid var(--rule);font-size:24px}
+.year-head + section{margin-top:22px}
+@media (max-width:480px){.roster li{grid-template-columns:1fr;gap:0}}
+
+/* Teaching and course pages */
+.items .links-line a{margin-right:4px}
+.course-box{margin:0 0 10px;font-size:15.5px}
+.course-box summary{cursor:pointer;color:var(--link)}
+.course-box ul{margin:6px 0 0;padding-left:20px}
+.course-box li{margin:0 0 4px}
+.lectures tr.unit td{padding-top:18px;font:600 16px/1.4 var(--serif);color:var(--ink)}
+.lectures tr.unit .ref{font:400 14px var(--sans);color:var(--muted);margin-left:8px}
+.lectures tr.unit .badge{vertical-align:1px}
+.lectures td.date{white-space:nowrap}
+
+/* Footer: name on the left, last-updated on the right (as on the MIT site) */
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px}
+
+/* Course page: information rows (label column + value) */
+dl.info{display:grid;grid-template-columns:140px minmax(0,1fr);gap:6px 16px;margin:0 0 14px}
+dl.info dt{color:var(--muted)}
+dl.info dd{margin:0}
+@media (max-width:480px){dl.info{grid-template-columns:1fr;gap:0}dl.info dd{margin-bottom:8px}}
+.back{margin-top:36px}
+
+/* ---- Justified body text: the paragraphs inside each page section. Headings, the name/page header,
+   menu, link rows and lists keep their usual left alignment. Delete this block to undo. ---- */
+section p:not(.more){text-align:justify;max-width:none}

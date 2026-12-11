@@ -1,0 +1,64 @@
+{
+  "title": "Students &amp; Advisees",
+  "intro": "Members of the Gaash Research Group: current students first, then completed theses and alumni, newest first.",
+  "prospective": "Students interested in computer architecture or machine learning are welcome to email me with a short note on their interests and a CV. Prospective Ph.D. students should also see the <a href=\"https://nitsri.ac.in\" target=\"_blank\" rel=\"noopener\">NIT Srinagar</a> admission notices.",
+  "_example_member": {"name":"Student Name","topic":"Thesis or project title","year":"2025","url":"","note":"co-advised with ...","now":"Current position (alumni only)"},
+  "_placeholder": "Entries with \"placeholder\": true are shown greyed out. Replace the text and delete that line once real details are available.",
+  "categories": [{"id":"current","title":"Current Students"},{"id":"alumni","title":"Alumni &amp; Theses Advised"}],
+  "groups": [
+    {
+      "id": "phd",
+      "category": "current",
+      "title": "Ph.D. Students",
+      "members": [
+        {"name":"[Student name]","topic":"[Research topic]","year":"20XX","url":"","note":"joined 20XX","placeholder":true},
+        {"name":"[Student name]","topic":"[Research topic]","year":"20XX","url":"","note":"joined 20XX","placeholder":true}
+      ]
+    },
+    {
+      "id": "mtech",
+      "category": "current",
+      "title": "Masters (M.Tech.) Students",
+      "members": [
+        {"name":"[Student name]","topic":"[Thesis topic]","year":"20XX","url":"","note":"","placeholder":true},
+        {"name":"[Student name]","topic":"[Thesis topic]","year":"20XX","url":"","note":"","placeholder":true}
+      ]
+    },
+    {
+      "id": "btech",
+      "category": "current",
+      "title": "Bachelors (B.Tech.) Students",
+      "members": [
+        {"name":"[Student name(s)]","topic":"[Project title]","year":"20XX","url":"","note":"","placeholder":true},
+        {"name":"[Student name(s)]","topic":"[Project title]","year":"20XX","url":"","note":"","placeholder":true}
+      ]
+    },
+    {
+      "id": "staff",
+      "category": "current",
+      "title": "Project Staff &amp; Research Interns",
+      "members": [{"name":"[Name]","topic":"[Project / role, e.g. JRF on JKST&amp;IC project]","year":"20XX","url":"","note":"","placeholder":true}]
+    },
+    {
+      "id": "phd-alumni",
+      "category": "alumni",
+      "title": "Ph.D. Theses",
+      "numbered": true,
+      "members": [{"name":"[Graduate name]","topic":"[Thesis title]","year":"20XX","url":"","note":"","placeholder":true,"now":"[Current position]"}]
+    },
+    {
+      "id": "mtech-alumni",
+      "category": "alumni",
+      "title": "M.Tech. Theses",
+      "numbered": true,
+      "members": [{"name":"[Graduate name]","topic":"[Thesis title]","year":"20XX","url":"","note":"","placeholder":true,"now":"[Current position]"}]
+    },
+    {
+      "id": "btech-alumni",
+      "category": "alumni",
+      "title": "B.Tech. Projects",
+      "numbered": true,
+      "members": [{"name":"[Student name(s)]","topic":"[Project title]","year":"20XX","url":"","note":"","placeholder":true,"now":"[Current position]"}]
+    }
+  ]
+}

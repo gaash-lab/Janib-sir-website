@@ -1,0 +1,85 @@
+{
+  "lede": "I am Dr. Janibul Bashir, a researcher dedicated to advancing the frontiers of Artificial Intelligence (AI) and Computer Architecture. I lead Gaash, a research group at NIT Srinagar focused on designing and optimizing innovative computer architectures that push the boundaries of AI applications. Our mission is to develop efficient, scalable, and adaptable systems that meet the dynamic demands of modern AI.",
+  "bio": [
+    "Janibul Bashir received his B. Tech degree in Information Technology from the National Institute of Technology Srinagar and his Ph.D. degree in Computer Science from the Indian Institute of Technology Delhi. He is currently an Assistant Professor in the Department of Information Technology at the National Institute of Technology Srinagar. He has previously worked at Samsung Research India Bangalore as a software engineer. He is also a visiting faculty at Atal Bihari Vajpayee-Indian Institute of Information Technology and Management (ABV-IIITM), Gwalior.",
+    "His research interests lie at the intersection of Artificial Intelligence (AI) and Computer Architecture. He focuses on developing efficient architectures for AI applications, advancing federated learning with transformers, and optimizing large language models for zero-shot and in-context learning. Additionally, he explores hybrid models that combine convolutional neural networks (CNNs) with transformers to enhance computer vision capabilities. Research works authored by Dr. Janibul Bashir have received several honours, including Best Paper nomination at NOCS 2020."
+  ],
+  "aboutNote": "Students interested in computer architecture or machine learning are welcome to email me with a short note on their interests and a CV.",
+  "cta": [
+    {"label":"Publications","href":"publications.html"},
+    {"label":"Projects","href":"projects.html"},
+    {"label":"Talks","href":"talks.html"},
+    {"label":"CV","href":""}
+  ],
+  "news": [
+    {"date":"2024-07","text":"Patent Granted on Optical NoCs for GPUs."},
+    {"date":"2024-01","text":"Research project accepted for funding by JKST&amp;IC as Co-PI (₹7.5 lakh)."},
+    {"date":"2024-01","text":"Research project accepted for funding by JKST&amp;IC as PI (₹8 lakh)."},
+    {"date":"2022-01","text":"Research project accepted for funding under SERB SRG scheme as PI - Completed (₹27 lakh)."},
+    {
+      "date": "2021-10",
+      "text": "Paper “FreqCounter: Efficient cacheability of encryption and integrity tree counters in secure processors” accepted in <i>Journal of System Architecture</i>."
+    },
+    {
+      "date": "2021-06",
+      "text": "Paper “Dynamic MTU: A smaller path MTU size technique to reduce packet drops in IPv6” accepted in <i>Journal of Computer and Information Sciences</i>."
+    }
+  ],
+  "research": {
+    "intro": "At Gaash, we are pioneering research in several cutting-edge areas:",
+    "areas": [
+      {
+        "title": "AI-Driven Computer Architectures",
+        "text": "We focus on creating high-performance architectures specifically optimized for complex AI applications, with an emphasis on achieving new levels of efficiency and adaptability."
+      },
+      {
+        "title": "Federated Learning and Transformers",
+        "text": "By fusing federated learning with transformer architectures, we are exploring ways to enhance privacy-preserving AI that generalizes effectively across diverse datasets while safeguarding user data."
+      },
+      {
+        "title": "Transformers for Large Language Models (LLMs)",
+        "text": "Our work with transformers extends to large language models, with a particular emphasis on zero-shot and in-context learning, enabling these models to perform well on new tasks with minimal or no additional training."
+      },
+      {
+        "title": "Vision Models: CNN and Transformer Synergies",
+        "text": "In computer vision, we are combining convolutional neural networks (CNNs) with transformers to develop hybrid models that surpass current benchmarks in image recognition and classification."
+      }
+    ]
+  },
+  "teaching": "I teach computer organization and architecture, machine learning and operating systems at NIT Srinagar, and have taught theory of computation, microprocessors, distributed systems, computer networks and quantum computing. Recorded lectures for most courses are on YouTube.",
+  "students": {
+    "text": "I work with Ph.D., M.Tech. and B.Tech. students in the Gaash Research Group on computer architecture and machine learning.",
+    "prospective": "<b>Prospective students:</b> if you are interested in computer architecture or machine learning, email me a short note on your interests along with your CV."
+  },
+  "experience": [
+    {"years":"October 2023 – October 2024","text":"<b>Head</b>, Department of Information Technology, National Institute of Technology, Srinagar"},
+    {"years":"August 2020 – Present","text":"<b>Assistant Professor</b>, National Institute of Technology, Srinagar"},
+    {"years":"October 2023 – Present","text":"<b>Trainee Teacher</b>, National Institute of Technology, Srinagar"},
+    {"years":"July 2015 – December 2016","text":"<b>Teaching Assistant</b>, Indian Institute of Technology, Dhanbad"},
+    {"years":"July 2014 – July 2015","text":"<b>Software Engineer</b>, Samsung Research India, Bangalore"}
+  ],
+  "education": [
+    {
+      "years": "Jan 2016 – August 2020",
+      "text": "<b>Ph.D.</b>, Indian Institute of Technology, Delhi. Computer Science and Engineering; advisor Prof. Smruti R. Sarangi"
+    },
+    {"years":"July 2010 – June 2014","text":"<b>B.Tech.</b>, National Institute of Technology, Srinagar. Information Technology"}
+  ],
+  "awards": [
+    {"year":"2024","text":"JKST&amp;IC research grant of approximately 8 lacs as PI."},
+    {"year":"2024","text":"JKST&amp;IC research grant of approximately 8 lacs as Co-PI."},
+    {"year":"2022","text":"SERB SRG research grant of approximately 27 lacs."},
+    {"year":"2020","text":"Best Paper Nomination at NOCS 2020."},
+    {"year":"2019","text":"Students travel grant for attending the International Conference at NYU New York, USA 2019."},
+    {"year":"2017","text":"Student Travel Grant for attending the International Conference at Portland Oregon, USA - 2017."},
+    {"year":"2017","text":"Student Travel grant for attending the International conference at BOSTON, USA 2017."},
+    {"year":"2015","text":"SPOT Award by Samsung research India, Bangalore 2015."},
+    {"year":"2015","text":"GATE fellowship award 2015 for GATE rank 343/115425."},
+    {"year":"2014","text":"University Gold Medal (B.Tech Information Technology) at NIT Srinagar 2014."}
+  ],
+  "service": [
+    "Head, Department of Information Technology, NIT Srinagar (Oct 2023 – Oct 2024).",
+    "Visiting faculty, ABV-Indian Institute of Information Technology and Management (ABV-IIITM), Gwalior.",
+    "[Reviewer / program committee roles to be added]"
+  ]
+}

@@ -1,0 +1,18 @@
+# Website editor: automatic backups made on every save (local history only)
+admin/backups/
+
+# Temporary files written while the editor saves
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor / tool settings
+.claude/
+.vscode/
+
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini

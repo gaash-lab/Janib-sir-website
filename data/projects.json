@@ -1,0 +1,66 @@
+{
+  "title": "Patents &amp; Funded Projects",
+  "intro": "Granted patents and externally funded research projects.",
+  "patents": [
+    {
+      "title": "Process and System for Using Unused Optical Power in Photonic On-Chip Networks",
+      "number": "202011006878",
+      "office": "Indian Patent Office",
+      "inventors": "Janibul Bashir, Smruti R. Sarangi",
+      "filed": "2020-02-18",
+      "year": 2020,
+      "granted": "",
+      "status": "Granted",
+      "url": ""
+    },
+    {
+      "title": "A Graphics Processor Unit (GPU) System with Photonics based On-chip Network",
+      "number": "201911047168",
+      "office": "Indian Patent Office",
+      "inventors": "Janibul Bashir, Smruti R. Sarangi",
+      "filed": "2019-11-19",
+      "year": 2019,
+      "granted": "2024-07",
+      "status": "Granted",
+      "url": ""
+    }
+  ],
+  "grants": [
+    {
+      "title": "Synergistic Development of Semiconductor and Digital Technologies for Automotive Sector",
+      "agency": "ANRF",
+      "scheme": "Partnerships for Accelerated Innovation and Research (PAIR) (Category B)",
+      "role": "Spoke Co-PI",
+      "amount": "₹2 crore",
+      "year": "",
+      "status": "Ongoing"
+    },
+    {
+      "title": "Tackling Climate Change with Artificial Intelligence: Use case for Jammu and Kashmir",
+      "agency": "JKST&amp;IC",
+      "scheme": "",
+      "role": "PI",
+      "amount": "₹8 lakh (approx.)",
+      "year": "2024",
+      "status": "Ongoing"
+    },
+    {
+      "title": "Real-time Two-way Translator for Speech and Hearing Impaired",
+      "agency": "JKST&amp;IC",
+      "scheme": "",
+      "role": "Co-PI",
+      "amount": "₹8 lakh (approx.)",
+      "year": "2024",
+      "status": "Ongoing"
+    },
+    {
+      "title": "EEPSON: Energy and Power Efficient Secure Optical on-chip Network for on-chip and off-chip communication",
+      "agency": "SERB",
+      "scheme": "Start-up Research Grant (SRG)",
+      "role": "PI",
+      "amount": "₹27 lakh (approx.)",
+      "year": "2022",
+      "status": "Completed"
+    }
+  ]
+}

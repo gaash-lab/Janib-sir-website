@@ -1,0 +1,40 @@
+{
+  "name": "Dr. Janibul Bashir",
+  "eyebrow": "NIT Srinagar · Gaash Lab",
+  "position": "Assistant Professor, Department of Information Technology",
+  "affiliations": ["National Institute of Technology Srinagar","Lead, Gaash Lab"],
+  "photo": "photo.jpg",
+  "description": "Janibul Bashir, Assistant Professor at NIT Srinagar. Computer architecture for AI and the Gaash Research Group.",
+  "highlightAuthors": ["Janibul Bashir","J. Bashir"],
+  "profiles": [
+    {"label":"Google Scholar","url":"https://scholar.google.co.in/citations?user=p_VztE0AAAAJ"},
+    {"label":"DBLP","url":"https://dblp.uni-trier.de/pid/204/3325.html"},
+    {"label":"ORCID","url":"https://orcid.org/0000-0001-6704-0937"},
+    {"label":"ResearchGate","url":"https://www.researchgate.net/profile/Janibul_Bashir"},
+    {"label":"LinkedIn","url":"https://www.linkedin.com/in/janibul-bashir-272b5b70/"}
+  ],
+  "nav": [
+    {"label":"Home","href":"index.html"},
+    {"label":"Research","href":"index.html#research"},
+    {"label":"Publications","href":"publications.html"},
+    {"label":"Projects","href":"projects.html"},
+    {"label":"Talks","href":"talks.html"},
+    {"label":"Students","href":"students.html"},
+    {"label":"Teaching","href":"teaching.html"},
+    {"label":"Contact","href":"index.html#contact"}
+  ],
+  "contact": {
+    "address": [
+      "Dr. Janibul Bashir",
+      "Department of Information Technology",
+      "National Institute of Technology, Srinagar",
+      "Jammu and Kashmir - 190006"
+    ],
+    "office": "2nd Floor, New CSE Building",
+    "email": "janibbashir@nitsri.ac.in",
+    "phone": "+91-8825099229"
+  },
+  "lastUpdated": "November 2026",
+  "cv": "",
+  "footer": "Dr. Janibul Bashir · Department of Information Technology, NIT Srinagar"
+}
