@@ -25,7 +25,7 @@ Useful features:
 - Type `&` normally. The editor stores it as `&amp;` for you. The **B**, **I** and **Link** buttons add bold, italics and links.
 - "Last updated" is set to the current month automatically when you save. You can turn this off under Site settings.
 
-When you publish, upload the `data/` folder, plus `files/` if you uploaded anything. Don't upload `admin/` or the `edit-site` files: the editor only works on your own computer.
+When you publish, upload the `data/` folder, plus `files/` if you uploaded anything. There's no need to upload `admin/` or the `edit-site` files: the editor only works on your own computer. If they're uploaded by mistake, the editor page just shows "Not Found".
 
 The rest of this guide explains the files themselves, in case you prefer to edit them by hand.
 

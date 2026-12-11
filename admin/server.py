@@ -15,7 +15,7 @@ import threading
 import webbrowser
 from http import HTTPStatus
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
-from urllib.parse import parse_qs, quote, urlparse
+from urllib.parse import parse_qs, quote, unquote, urlparse
 
 PORT = int(os.environ.get("EDITOR_PORT", "8766"))
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -32,6 +32,9 @@ UPLOAD_TYPES = {
     ".zip", ".txt", ".csv", ".ipynb", ".py", ".c", ".cpp", ".mp4", ".mp3",
 }
 BACKUP_NAME = re.compile(r"^(?P<file>[a-z]+)-(?P<stamp>\d{8}-\d{6}(?:-\d+)?)\.json$")
+# The editor page may only load its own files, and no other site may show it inside a frame.
+EDITOR_CSP = ("default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https: data:; "
+              "object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'")
 
 
 def safe_filename(name):
@@ -51,7 +54,18 @@ class Handler(SimpleHTTPRequestHandler):
             sys.stderr.write("  %s %s\n" % (self.command, self.path))
 
     def end_headers(self):
+        path = urlparse(self.path).path
         self.send_header("Cache-Control", "no-store")
+        self.send_header("X-Content-Type-Options", "nosniff")
+        self.send_header("X-Frame-Options", "DENY")
+        self.send_header("Referrer-Policy", "no-referrer")
+        if path.startswith("/files/"):
+            # Uploaded files open as inert documents: a script hidden in one (e.g. inside an SVG) cannot run.
+            self.send_header("Content-Security-Policy", "sandbox")
+        elif path.startswith(("/admin/", "/api/")):
+            self.send_header("Content-Security-Policy", EDITOR_CSP)
+        else:
+            self.send_header("Content-Security-Policy", "frame-ancestors 'none'")
         super().end_headers()
 
     # --- request guards -------------------------------------------------
@@ -77,10 +91,26 @@ class Handler(SimpleHTTPRequestHandler):
     def fail(self, message, status=HTTPStatus.BAD_REQUEST):
         self.send_json({"ok": False, "error": message}, status)
 
-    # --- routes -----------------------------------------------------------
-    def do_GET(self):
+    def refuse_read(self):
+        """Checks shared by GET and HEAD. Sends an error and returns True if the request is refused."""
         if not self.host_ok():
-            return self.fail("Bad host", HTTPStatus.FORBIDDEN)
+            self.send_error(HTTPStatus.FORBIDDEN, "Bad host")
+            return True
+        # Hidden files and folders (.git, .htaccess, …) are never served.
+        if any(part.startswith(".") for part in unquote(urlparse(self.path).path).split("/")):
+            self.send_error(HTTPStatus.NOT_FOUND)
+            return True
+        return False
+
+    # --- routes -----------------------------------------------------------
+    def do_HEAD(self):
+        if self.refuse_read():
+            return None
+        return super().do_HEAD()
+
+    def do_GET(self):
+        if self.refuse_read():
+            return None
         url = urlparse(self.path)
         if url.path == "/api/ping":
             return self.send_json({"ok": True, "editor": 1})

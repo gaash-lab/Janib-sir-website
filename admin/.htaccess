@@ -1,0 +1,8 @@
+# The website editor only runs on your own computer (edit-site.bat / edit-site.command).
+# If this folder is ever uploaded to an Apache web server, answer every request for it with "404 Not Found".
+<IfModule mod_alias.c>
+  RedirectMatch 404 .*
+</IfModule>
+<IfModule !mod_alias.c>
+  Require all denied
+</IfModule>

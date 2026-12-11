@@ -2,7 +2,7 @@
 
 All content lives in `data/*.json`. The HTML pages are empty shells; `script.js` fills them in.
 
-**Easiest way to update content: double-click `edit-site.bat` (Windows) or `edit-site.command` (Mac).** It opens a website editor in the browser (http://localhost:8766/admin/) with forms for every page: news, papers, students, courses and lectures, talks, settings. Press **Save** and the changes are written into `data/*.json`. The previous version of each file is kept in `admin/backups/` and can be restored with **History**. Files uploaded through the editor (PDFs, slides, photo, CV) go into `files/`. The editor needs Python 3 and works only on your own computer. Don't upload `admin/` or the `edit-site` launchers to the web server.
+**Easiest way to update content: double-click `edit-site.bat` (Windows) or `edit-site.command` (Mac).** It opens a website editor in the browser (http://localhost:8766/admin/) with forms for every page: news, papers, students, courses and lectures, talks, settings. Press **Save** and the changes are written into `data/*.json`. The previous version of each file is kept in `admin/backups/` and can be restored with **History**. Files uploaded through the editor (PDFs, slides, photo, CV) go into `files/`. The editor needs Python 3 and works only on your own computer: anywhere else (the `open-site` preview, or a web server) `admin/` shows only "Not Found", and on Apache servers `admin/.htaccess` blocks the folder completely. Still, there's no need to upload `admin/` or the `edit-site` launchers to the web server.
 
 **To edit the JSON files by hand, see [GUIDE.md](GUIDE.md)**: a step-by-step guide with copy-paste examples for papers, news, students, courses, talks and more.
 

@@ -916,14 +916,6 @@ async function save() {
     S.data.site.lastUpdated = monthYear();
     if (!files.includes("site")) files.push("site");
   }
-  if (!S.canSave) {
-    files.forEach((f) => {
-      const a = h("a", { href: URL.createObjectURL(new Blob([fmt(S.data[f]) + "\n"], { type: "application/json" })), download: f + ".json" });
-      document.body.append(a); a.click(); a.remove();
-    });
-    toast("Downloaded " + files.map((f) => f + ".json").join(", ") + ". Copy them into the data folder, replacing the old files.");
-    return;
-  }
   const btn = $("#saveBtn");
   btn.disabled = true; btn.textContent = "Saving…";
   const failed = [];
@@ -997,9 +989,8 @@ function updateChrome() {
   const st = $("#status");
   const names = [...S.dirty].map((f) => pageOf(f).title);
   st.replaceChildren(names.length ? h("span", { class: "dirty" }, "Unsaved changes: " + names.join(", "))
-    : h("span", { class: "clean" }, S.canSave ? "All changes saved" : "No changes"));
+    : h("span", { class: "clean" }, "All changes saved"));
   $("#saveBtn").disabled = !S.dirty.size;
-  $("#saveBtn").textContent = S.canSave ? "Save" : "Download changed files";
   $("#discardBtn").disabled = !S.dirty.size;
   document.querySelectorAll(".side a").forEach((a) => {
     const dot = a.querySelector(".dot");
@@ -1061,18 +1052,27 @@ async function loadData() {
     } catch (e) { delete S.data[f]; S.broken[f] = { missing: true, error: e.message }; }
   }));
 }
+const reveal = () => document.documentElement.classList.add("ready");
+// Shown wherever the editor server isn't running (the open-site preview, or a web host if this folder was uploaded by mistake).
+function notFound() {
+  document.title = "404 Not Found";
+  document.body.className = "not-found";
+  document.body.replaceChildren(h("h1", {}, "Not Found"), h("p", {}, "The requested URL was not found on this server."));
+  reveal();
+}
 async function start() {
   if (location.protocol === "file:") {
     $("#main").replaceChildren(h("section", { class: "card" }, h("h2", {}, "Open the editor with the launcher"),
       h("p", {}, "Browsers can't load or save the website's files from a page opened straight from disk. Close this tab and double-click edit-site.bat (Windows) or edit-site.command (Mac) in the website folder.")));
+    reveal();
     return;
   }
   try {
     const r = await fetch("/api/ping", { cache: "no-store" });
     S.canSave = r.ok && (await r.json()).editor === 1;
   } catch (e) { S.canSave = false; }
-  if (!S.canSave) $("#banner").append(h("div", { class: "bar" }, "Saving is off because this page wasn't opened through the editor. Close it and double-click ",
-    h("code", {}, "edit-site.bat"), " (Windows) or ", h("code", {}, "edit-site.command"), " (Mac). Until then, \"Download changed files\" gives you the edited files to copy into the data folder."));
+  if (!S.canSave) { notFound(); return; }
+  reveal();
   await loadData();
   const want = location.hash.slice(1);
   if (PAGES.some((p) => p.id === want)) S.page = want;

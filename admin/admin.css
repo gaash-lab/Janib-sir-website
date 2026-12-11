@@ -31,8 +31,9 @@ button,input,select,textarea{font:inherit;color:inherit}
 .icon-btn.del:hover:not(:disabled){background:var(--danger-soft);color:var(--danger)}
 .icon-btn:disabled{opacity:.3;cursor:default}
 
-#banner .bar{padding:10px 20px;background:var(--warn-soft);color:var(--warn);border-bottom:1px solid #f0d9ae;font-size:14px}
-#banner code{background:rgba(0,0,0,.06);padding:1px 5px;border-radius:4px}
+/* What the page shows when the editor isn't running: a plain server-style "Not Found" */
+body.not-found{background:#fff;color:#000;font:16px/1.4 "Times New Roman",serif;padding:8px 16px}
+body.not-found h1{font-size:2em;margin:.67em 0}
 
 /* Layout */
 .layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:0;min-height:calc(100vh - 53px)}
