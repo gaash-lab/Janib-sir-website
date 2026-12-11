@@ -1,49 +1,140 @@
-# Janibul Bashir — homepage
+# Dr. Janibul Bashir — Academic Website
 
-All content lives in `data/*.json`. The HTML pages are empty shells; `script.js` fills them in.
+Personal academic website of Dr. Janibul Bashir, Assistant Professor, Department of Information Technology, NIT Srinagar, and lead of the Gaash Research Group.
 
-**Easiest way to update content: double-click `edit-site.bat` (Windows) or `edit-site.command` (Mac).** It opens a website editor in the browser (http://localhost:8766/admin/) with forms for every page: news, papers, students, courses and lectures, talks, settings. Press **Save** and the changes are written into `data/*.json`. The previous version of each file is kept in `admin/backups/` and can be restored with **History**. Files uploaded through the editor (PDFs, slides, photo, CV) go into `files/`. The editor needs Python 3 and works only on your own computer: anywhere else (the `open-site` preview, or a web server) `admin/` shows only "Not Found", and on Apache servers `admin/.htaccess` blocks the folder completely. Still, there's no need to upload `admin/` or the `edit-site` launchers to the web server.
+The site is fully static: plain HTML, CSS and JavaScript, with all content stored in JSON files. There is no build step, no database and no server-side code. Any web server that can serve files can host it.
 
-**To edit the JSON files by hand, see [GUIDE.md](GUIDE.md)**: a step-by-step guide with copy-paste examples for papers, news, students, courses, talks and more.
+---
 
-| Page | Data file |
+## Deploying
+
+### What to publish
+
+Publish these files and folders, keeping the same structure:
+
+```
+index.html  publications.html  projects.html  talks.html  students.html  teaching.html  course.html
+script.js   style.css          photo.jpg
+data/                       all site content (JSON)
+files/                      uploaded PDFs, slides and images (exists once something has been uploaded)
+```
+
+Leave these out. They are only used for editing on a local computer:
+
+```
+admin/   edit-site.bat   edit-site.command   open-site.bat   open-site.command
+README.md   GUIDE.md   _config.yml   .gitignore   .git/
+```
+
+If `admin/` is uploaded by mistake, nothing breaks. The editor only works on a local computer, so on a live server the page shows "Not Found". On Apache servers, `admin/.htaccess` also blocks the folder completely.
+
+### Option A: institute web server (Apache, Nginx or similar)
+
+Copy the files listed above into the web root, or into any subfolder. All paths are relative, so the site works at a domain root (`https://example.ac.in/`) or in a subfolder (`https://example.ac.in/~janib/`).
+
+With `rsync` over SSH:
+
+```bash
+rsync -av \
+  --exclude '.git' --exclude '.gitignore' --exclude 'admin/' \
+  --exclude 'edit-site.*' --exclude 'open-site.*' \
+  --exclude '*.md' --exclude '_config.yml' \
+  ./ user@server:/path/to/public_html/
+```
+
+SFTP or a control-panel file manager works just as well: upload the files and folders listed under "What to publish".
+
+Server requirements:
+
+- Serve `.json` files. All common servers do this by default, as `application/json`.
+- Make the files readable by the web server (typically `644` for files, `755` for folders).
+- HTTPS is recommended. Nothing else is needed.
+
+### Option B: GitHub Pages
+
+1. In the repository, open **Settings → Pages**.
+2. Under **Build and deployment**, choose **Deploy from a branch**, select the `master` branch and the `/ (root)` folder, then **Save**.
+3. After a minute or two the site is live at `https://gaash-lab.github.io/<repository-name>/`.
+
+The included `_config.yml` keeps the editor, launchers and documentation out of the published site. Every push to `master` redeploys the site automatically.
+
+For a custom domain, add it under **Settings → Pages → Custom domain** and point the domain's DNS at GitHub Pages as described in GitHub's documentation.
+
+### After deploying: quick check
+
+1. Open the home page. The name, photo, menu and sections should appear.
+2. Open **Publications**, **Teaching** and one course page (e.g. `course.html?id=itt303-autumn-2026`).
+3. Open the browser's developer console (F12). There should be no errors.
+
+---
+
+## Updating content
+
+Content changes only touch `data/*.json` (and `files/` for uploads). The HTML, JavaScript and CSS don't need to change.
+
+**With the website editor (recommended).** On a computer with Python 3, double-click `edit-site.bat` (Windows) or `edit-site.command` (macOS). A form-based editor opens at http://localhost:8766/admin/ for news, publications, students, courses and lectures, talks and site settings. **Save** writes straight into `data/`, and the previous version of each file is kept in `admin/backups/`.
+
+**By hand.** Edit the JSON files directly. [GUIDE.md](GUIDE.md) explains every file with copy-paste examples.
+
+To publish an update:
+
+- **GitHub Pages:** commit and push to `master`. The site redeploys on its own.
+- **Institute server:** upload the changed `data/` files (and `files/`, if anything was uploaded), replacing the old ones.
+
+**Local preview.** Double-click `open-site.bat` (Windows) or `open-site.command` (macOS), or run `python -m http.server 8000` in this folder and open http://localhost:8000. Opening `index.html` directly from disk won't work, because browsers block loading the JSON files that way.
+
+---
+
+## How it works
+
+Each HTML page is an empty shell that names its data file. `script.js` loads `data/site.json` plus that page's data file and renders the page in the browser.
+
+| Page | Content file |
 |---|---|
-| every page (name, photo, profile links, menu, contact, "last updated") | `data/site.json` |
-| `index.html` (numbered sections: About, News, Research, Teaching, Students, Education &amp; Experience, Awards, Service, Contact) | `data/home.json` |
+| Every page: name, photo, profile links, menu, contact, footer | `data/site.json` |
+| `index.html`: About, News, Research, Teaching, Students, Experience, Awards, Service, Contact | `data/home.json` |
 | `publications.html` | `data/publications.json` |
-| `projects.html` (patents, funded projects) | `data/projects.json` |
-| `teaching.html` (courses by academic year) | `data/teaching.json` |
-| `course.html?id=...` (one page per course: information, announcements, schedule, textbooks) | `data/teaching.json` |
-| `students.html` | `data/students.json` |
+| `projects.html`: patents and funded projects | `data/projects.json` |
 | `talks.html` | `data/talks.json` |
+| `students.html` | `data/students.json` |
+| `teaching.html`, and `course.html?id=…` for each course | `data/teaching.json` |
 
-## Common edits
+Repository layout:
 
-- **News item:** add `{ "date": "2026-10", "text": "..." }` at the top of `news` in `home.json`.
-- **Paper:** add an object to `papers` in `publications.json`. `type` decides the section: `"conference"`, `"journal"`, `"book"` (books and chapters), `"preprint"` or `"thesis"`. Papers are grouped by `year` and numbered automatically per section, counting down so the newest has the highest number: C13 … C1 (conference), J17 … J1 (journal), B (books and chapters), P (preprints). The letter is the section's `prefix` in `sections`; change it there. Each entry can be linked directly, e.g. `publications.html#j5`. Names listed in `highlightAuthors` (site.json) are shown in bold. Optional fields: `"links": [{ "label": "DOI", "url": "..." }, { "label": "pdf", "url": "..." }]`, `"award": "Best Paper"` (highlighted badge), `"badge": "Poster"` (plain badge), `"abstract": "..."` (shown behind an "abstract" toggle). Entries with a `"source"` note were added from DBLP/Crossref/ORCID and were not on the previous website; check them and delete the note.
-- **Student:** add `{ "name": "...", "topic": "...", "year": "...", "url": "", "note": "" }` to a group's `members` in `students.json`. Groups are Ph.D. / Masters / Bachelors / Project staff (under "Current Students") and Ph.D. / M.Tech. theses and B.Tech. projects (under "Alumni"); each group's `category` decides which. Alumni can have `"now": "current position"`. Empty groups are hidden.
-- **Talk:** add `{ "section": "invited", "title": "...", "venue": "...", "date": "2025-03", "place": "City", "links": [{ "label": "slides", "url": "..." }] }` to `talks` in `talks.json`. Sections: `recorded`, `invited`, `conference`.
-- **Placeholders:** text written in `[square brackets]` and entries with `"placeholder": true` are shown greyed out. They stand in for details not yet available (students, talks, the Ph.D. thesis title, reviewer roles). Replace the text and delete `"placeholder": true` when the real details are known.
-- **Courses** (`teaching.json`): `courses` has one entry per course per semester. The Teaching page lists them by academic year (the newest year as "2026-27 Courses", older ones under "Prior Year Courses"), and each title links to that course's own page, `course.html?id=<id>`.
-  - Required: `id` (unique, e.g. `"itt303-autumn-2027"`), `title`, `session` (`"Autumn"`/`"Spring"`), `year`, `academicYear` (`"2027-28"`).
-  - Shown on the course page when present: `code`, `institute`, `instructor`, `days`, `venue`, `description`, `overview`, `prerequisites`, `playlist` (`{ "label", "url" }`), `announcements` (`{ "text", "url", "label" }`), `textbooks` (`{ "type", "title", "author" }`), `references` (`{ "text", "url", "label" }`).
-  - The schedule is `units`: `[{ "title": "Processor Pipelining", "reference": "TB-Chapter 9", "lectures": [{ "no": 1, "topic": "...", "date": "2027-08-04", "links": [{ "label": "slides", "url": "..." }, { "label": "video", "url": "..." }] }] }]`. Without `units` the page shows a "to be added" placeholder.
-  - If a course has its own external website, add `"website": "https://..."` and the Teaching page links there instead.
-  - To add a new semester, copy an entry (`_example_course` shows all fields), give it a new `id`, and change the term and lectures.
-  - `playlists` are the full YouTube lecture playlists; `videos` are short tutorial videos.
-- **CV:** put a link (e.g. `"cv": "cv.pdf"`) in `site.json` and a "CV →" link appears on the home page and the publications page.
-- **Menu:** edit `nav` in `site.json`.
+```
+├── index.html, publications.html, …   page shells
+├── course.html                         one page per course, chosen by ?id=
+├── script.js                           renders every page from data/
+├── style.css                           styles
+├── photo.jpg                           profile photo
+├── data/                               all content (JSON)
+├── files/                              uploads from the editor (created on first upload)
+├── admin/                              local website editor (not deployed)
+│   ├── index.html, admin.js, admin.css
+│   ├── server.py                       local server: saves data/, takes uploads, keeps backups
+│   └── .htaccess                       blocks this folder if it's ever uploaded to Apache
+├── edit-site.bat / edit-site.command   start the editor
+├── open-site.bat / open-site.command   preview the site locally
+├── GUIDE.md                            content-editing guide
+└── _config.yml                         GitHub Pages: keeps local-only files out of the published site
+```
 
-Text may contain simple HTML such as `<i>`, `<b>`, `<a href="...">`. Write `&` as `&amp;`. Keep the JSON valid: double quotes, commas between items, no comma after the last item.
+---
 
-## Viewing locally
+## Troubleshooting
 
-Browsers block loading JSON from a page opened directly from disk, so use the launcher instead of double-clicking `index.html`. It starts a small local server and opens the site at http://localhost:8765. Close its window to stop it. Python 3 must be installed.
+| Symptom | Cause and fix |
+|---|---|
+| Blank page, or "Could not load data/….json" | The `data/` folder is missing or unreadable on the server, or a JSON file has a syntax error. Check that `data/` was uploaded with read permissions, and validate the named file (e.g. at jsonlint.com). |
+| A course page says "Course not found" | The `id` in the link doesn't match any course `id` in `data/teaching.json`. |
+| Changes don't show up | Hard-refresh the page (Ctrl+F5, or Cmd+Shift+R on macOS). Data files are requested with `no-cache`, so a normal reload usually picks up changes. |
+| Fonts look different | The site uses Google Fonts (Source Serif 4, Source Sans 3). If a network blocks Google Fonts, the site falls back to system fonts and works normally. |
+| `/admin/` shows "Not Found" on the live site | Expected. The editor only runs on a local computer. |
 
-- **Windows:** double-click `open-site.bat`.
-- **macOS:** double-click `open-site.command`. The first time only, macOS may need it marked as runnable: in Terminal, run `chmod +x open-site.command` in this folder. If macOS says it is from an unidentified developer, right-click it → Open.
-- **Linux:** run `sh open-site.command`.
+---
 
-Or by hand: `python -m http.server 8000`, then open http://localhost:8000.
+## Security notes
 
-On a real web host (GitHub Pages, the institute server) none of this is needed. Upload the folder as-is; the launcher files can be left out.
+- The live site is static and has no login, forms or server-side code.
+- The editor's server (`admin/server.py`) only listens on `127.0.0.1`. It refuses requests from other websites and other host names, never serves hidden files such as `.git`, and serves uploads with scripts disabled.
+- Text in the data files is rendered as HTML so that it can include links and italics. Only trusted people should have write access to `data/`.

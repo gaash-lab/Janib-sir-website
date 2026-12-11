@@ -1,0 +1,9 @@
+# GitHub Pages settings. Files that are only used for editing on a computer are not published.
+exclude:
+  - admin
+  - edit-site.bat
+  - edit-site.command
+  - open-site.bat
+  - open-site.command
+  - README.md
+  - GUIDE.md
