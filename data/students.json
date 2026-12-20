@@ -50,9 +50,10 @@
       "category": "alumni",
       "title": "Ph.D. Theses",
       "numbered": true,
-      "members": [{"name":"Uzmat Ul Nisa","topic":"Energy, Power, Performance-Efficient and Secure Optical On-Chip Interconnection Networks","year":"2025","url":"","note":"","placeholder":true,"now":"Faculty NIT Srinagar [Temporary]"},
-      {"name":"Aaqib Zahoor","topic":"Influence Maximization on Temporal Networks","year":"2026","url":"","note":"","placeholder":true,"now":"TA IIT Delhi [Temporary]"}
-]
+      "members": [
+      {"name":"Aaqib Zahoor","topic":"Influence Maximization on Temporal Networks","year":"2026","url":"","note":"","placeholder":true,"now":"TA IIT Delhi [Temporary]"},
+      {"name":"Uzmat Ul Nisa","topic":"Energy, Power, Performance-Efficient and Secure Optical On-Chip Interconnection Networks","year":"2025","url":"","note":"","placeholder":true,"now":"Faculty NIT Srinagar [Temporary]"}
+    ]
     },
     {
       "id": "mtech-alumni",

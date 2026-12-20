@@ -11,6 +11,14 @@
   "papers": [
     {
       "year": 2026,
+      "type": "conference",
+      "title": "Eavesdropping and Integrity Attack Detection in Optical Network-on-Chip Using Machine Learning",
+      "authors": ["Uzmat Ul Nisa","Janibul Bashir"],
+      "venue": "18th International Conference on Security of Information and Networks (SIN)",
+      "links": [{"label":"DOI","url":"10.1109/SIN71704.2026"}]
+    },
+    {
+      "year": 2026,
       "type": "preprint",
       "title": "Bolbosh: Script-Aware Flow Matching for Kashmiri Text-to-Speech",
       "authors": [
