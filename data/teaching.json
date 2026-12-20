@@ -13,9 +13,13 @@
     "instructor": "Dr. Janibul Bashir",
     "days": "Mon, Tue, Wed",
     "venue": "PF3",
-    "description": "Short catalogue description.",
-    "overview": "One-paragraph overview shown on the course page.",
-    "textbooks": [{"type":"Text Book (TB 1)","title":"Book title","author":"Author"}],
+    "description": "Introduction, System calls and their implementation, Processes, Process Scheduling, Segmentation, Virtual memory, Threads, Concurrency, File System.",
+    "overview": "In this course, we will understand the conceptual pieces that are fundamental to operating systems: virtualization, concurrency, and persistence. In understanding the details, you will also learn the practical, including how an operating system does things like schedule the CPU, manage memory, and store files persistently.",
+    "prerequisites": "Knowledge of C programming (refer to the <i>Head First C</i> book).",
+    "playlist": {"label":"Operating Systems video lectures by Prof. Sorav Bansal","url":"https://homecse.iitd.ac.in/"},
+    "textbooks": [{"type":"Text Book (TB)","title":"Operating System Concepts","author":"A. Silberschatz, P. B. Galvin and G. Gagne (Sixth Edition)"},
+                  {"type":"Reference (R)","title":"Operating Systems (Three Easy Pieces)","author":"Remzi H., Andrew C."}
+              ],
     "announcements": [{"text":"Classes start on ...","url":"","label":""}],
     "units": [
       {
@@ -26,6 +30,66 @@
     ]
   },
   "courses": [
+
+    {
+      "id": "itt251-spring-2026",
+      "title": "Operating Systems Lab",
+      "code": "ITL251",
+      "session": "Spring",
+      "year": 2026,
+      "academicYear": "2026-27",
+      "institute": "NIT Srinagar",
+      "instructor": "Dr. Janibul Bashir",
+      "days": "Mon, Tues, Wed",
+      "venue": "PF3",
+      "description": "Learning to use linux OS and compiling the same, System call usage, Learning xv6 operating system, shell implementation",
+      "overview": "In this Lab, we will learn the implementation of operating system functionalities. We will develop the programs to perform the functionalities of the OS and add those functionalities to the open source kernel",
+      "textbooks": [
+        {"type":"Programming Practice (P1)","title":"Programming in C","author":"A. D. Marshell"},
+        {"type":"XV6 (R1)","title":"Xv6, a simple Unix-like teaching operating system","url":"https://pdos.csail.mit.edu/6.828/2026/xv6.html","label": "Link"}
+      ],
+      "announcements": [
+        {"text":"Classes Started From 20-07-2026","url":"","label":""},
+        {
+          "text": "Tutorial 1 Released",
+          "url": "https://docs.google.com/document/d/199C-MZR_a6_r04tpM5yo1YhK83_pTy3hg7kBD-If1BY/edit?usp=sharing",
+          "label": "link"
+        },
+        {"text":"Assignment 1","url":"https://drive.google.com/drive/folders/1193zzAnD-roKhECHp0AmlkdjcE304Bxz?usp=sharing","label":"link"}
+      ],
+      "units": []
+    },
+    {
+      "id": "itl251-spring-2026",
+      "title": "Operating Systems Lab",
+      "code": "ITT303",
+      "session": "Autumn",
+      "year": 2026,
+      "academicYear": "2026-27",
+      "institute": "NIT Srinagar",
+      "instructor": "Dr. Janibul Bashir",
+      "days": "Mon, Tues, Wed",
+      "venue": "PF3",
+      "description": "Introduction to computer architecture, Language of Bits, Assembly Language, Instruction set Architecture, RISC-V, Basic Processor Design, Pipelining, Computer Arithmetic, and Memory.",
+      "overview": "In this course, we'll study about the architecture and organization of computer systems. We will study about the basic processor designing, pipelining and memory systems.",
+      "playlist": {"label":"Video playlist","url":"https://youtu.be/4lcKj0xnXkg?si=Hj2FSoizkF3dLVOy"},
+      "textbooks": [
+        {"type":"Text Book (TB 1)","title":"Computer Organisation and Architecture","author":"Smruti Ranjan Sarangi"},
+        {"type":"Text Book (TB 2)","title":"Digital Design and Computer Architecture","author":"Harris et al."},
+        {"type":"Reference (R1)","title":"Computer Organisation and Embedded Systems","author":"Carl Hamachar et al."},
+        {"type":"Reference (R2)","title":"Computer Organisation and Design","author":"Patterson et al."}
+      ],
+      "announcements": [
+        {"text":"Classes Started From 20-07-2026","url":"","label":""},
+        {
+          "text": "Tutorial 1 Released",
+          "url": "https://docs.google.com/document/d/199C-MZR_a6_r04tpM5yo1YhK83_pTy3hg7kBD-If1BY/edit?usp=sharing",
+          "label": "link"
+        },
+        {"text":"Assignment 1","url":"https://drive.google.com/drive/folders/1193zzAnD-roKhECHp0AmlkdjcE304Bxz?usp=sharing","label":"link"}
+      ],
+      "units": []
+    },
     {
       "id": "itt303-autumn-2026",
       "title": "Computer Organization and Architecture",
